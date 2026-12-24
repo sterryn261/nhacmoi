@@ -1,3 +1,115 @@
+/* Lưu ý: File HTML nào cũng phải link với cái này */
 :root {
-  background: palegreen;
+  /* Biến màu sắc với biến font chữ */
+  --font-sans: Arial, Helvetica, sans-serif;
+
+  --primary: #fbfbfb;
+  --primary-hover: #d1d1d1;
+  --primary-active: #a1a1a1;
+  --primary-disabled: #f0f0f0;
+
+  --secondary: #1e1e1e;
+  --secondary-hover: #353535;
+  --secondary-active: #101010;
+  --secondary-disabled: #717171;
+
+  --accent: #5ad8cc;
+  --accent-hover: #65e6da;
+  --accent-active: #53c7bc;
+  --accent-disabled: #53c7bc;
+
+  --info: #0993dd;
+  --warning: #f7dc10;
+  --error: #df2424;
+  --complete: #29bf24;
+
+  font-family: var(--font-sans);
+}
+
+/* Dark mode */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #1e1e1e;
+    --primary-hover: #353535;
+    --primary-active: #101010;
+    --primary-disabled: #717171;
+
+    --secondary: #fbfbfb;
+    --secondary-hover: #d1d1d1;
+    --secondary-active: #a1a1a1;
+    --secondary-disabled: #f0f0f0;
+  }
+}
+
+/* 
+    border-box là thuộc tính để tính padding và border vào tính toán width và height, chống trường hợp HTML bị 
+    rộng hơn dự kiến.
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/*
+    Để lướt cho mượt
+*/
+html {
+  scroll-behavior: smooth;
+}
+
+/*
+    Tắt lướt mượt, và giảm animation nếu máy người dùng yếu
+*/
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 
+    Bỏ margin mặc định làm ơn
+*/
+body {
+  margin: 0;
+  min-height: 100dvh;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  max-width: 65ch;
+}
+
+/* 
+  Tránh trường hợp form sai với css
+*/
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+[role="button"] {
+  cursor: pointer;
 }
