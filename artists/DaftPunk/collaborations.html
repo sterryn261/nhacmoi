@@ -1,5 +1,5 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -198,64 +198,24 @@
       </div>
 
     </main>
-  <footer>
-      <input
-        id="seek"
-        type="range"
-        disabled
-        min="0"
-        max="245"
-        step="0.1"
-        value="98"
-        aria-label="Tua bài hát"
-      />
+  <footer aria-label="Trình phát nhạc mẫu">
+      <span class="timeline" aria-hidden="true"></span>
       <div class="controls">
-        <button disabled id="prev" aria-label="Bài trước" title="Bài trước">
-          <img src="/assets/home/prev.svg"  />
-        </button>
-        <button disabled id="play" aria-label="Phát" title="Phát">
-          <img src="/assets/home/play.svg"  />
-        </button>
-        <button disabled id="next" aria-label="Bài sau" title="Bài sau">
-          <img src="/assets/home/next.svg"  />
-        </button>
-        <span id="clock">01:38 / 04:05</span>
+        <img id="prev" src="/assets/home/prev.svg" alt="Bài trước" />
+        <a href="/player.html" aria-label="Mở trình phát"><img src="/assets/home/play.svg" alt="" /></a>
+        <img src="/assets/home/next.svg" alt="Bài sau" />
+        <span id="clock">01:43 / 04:17</span>
       </div>
-      <a class="track" href="#player">
-        <div class="cover"><img src="/assets/home/cover.png"  /></div>
-        <div>
-          <strong>Tên nhạc</strong>
-          <p>Tên tác giả</p>
-        </div>
+      <a class="track" href="/player.html">
+        <div class="cover"><img class="real-cover" src="/assets/images/NirvanaNevermindalbumcover.jpg" alt="Nevermind" /></div>
+        <div><strong>Lithium</strong><p>Nirvana</p></div>
       </a>
       <div class="options">
-        <input
-          id="volume"
-          type="range"
-          disabled
-          value="40"
-          aria-label="Âm lượng"
-        />
-        <button disabled id="mute" aria-label="Tắt tiếng" title="Tắt tiếng">
-          <img src="/assets/home/volume.svg"  />
-        </button>
-        <button disabled id="repeat" aria-label="Lặp lại" title="Lặp lại">
-          <img src="/assets/home/repeat.svg"  />
-        </button>
-        <button
-          disabled
-          id="shuffle"
-          aria-label="Ngẫu nhiên"
-          title="Ngẫu nhiên"
-        >
-          <img src="/assets/home/shuffle.png"  />
-        </button>
-        <a id="expand" href="#player" aria-label="Mở trình phát"
-          ><img src="/assets/home/expand.svg"  
-        /></a>
-        <a id="collapse" href="#home" aria-label="Thu nhỏ về trang chủ"
-          ><img src="/assets/home/expand.svg"  
-        /></a>
+        <span class="volume" aria-hidden="true"></span>
+        <img id="mute" src="/assets/home/volume.svg" alt="Âm lượng" />
+        <img src="/assets/home/repeat.svg" alt="Lặp lại" />
+        <img id="shuffle" src="/assets/home/shuffle.png" alt="Ngẫu nhiên" />
+        <a id="expand" href="/player.html" aria-label="Mở rộng"><img src="/assets/home/expand.svg" alt="" /></a>
       </div>
     </footer>
   </body>
