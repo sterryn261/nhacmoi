@@ -139,15 +139,9 @@ main {
   scrollbar-width: thin;
 }
 
-/* Đường dẫn #... chọn màn hình. Khi chưa chọn, hiển thị trang chủ. */
 .page {
-  display: none;
   padding: clamp(24px, 2.5vw, 37px) 0 36px var(--gap);
   min-height: 100%;
-}
-.page:target,
-main:not(:has(.page:target)) #home {
-  display: block;
 }
 
 section + section {

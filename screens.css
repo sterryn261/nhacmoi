@@ -5,54 +5,22 @@
   color: inherit;
 }
 .active,
-body:has(#library:target) a[href="#library"],
-body:has(#discover:target) a[href="#discover"],
-body:has(#home:target) nav a[href="#home"],
-body:not(:has(.page:target)) nav a[href="#home"] {
+body:has(#library) nav a[href="/library.html"],
+body:has(#discover) nav a[href="/discover.html"],
+body:has(#home) nav a[href="/"] {
   color: var(--accent);
 }
-:disabled {
-  cursor: default;
-}
-#seek {
-  --progress: 40%;
-  position: absolute;
-  left: 0;
-  top: -7px;
-  width: 100%;
-  margin: 0;
-  height: 22px;
-  appearance: none;
-  background: linear-gradient(
-      to right,
-      var(--accent) var(--progress),
-      var(--primary-hover) 0
-    )
-    center / 100% 6px no-repeat;
-}
-#seek::-webkit-slider-thumb {
-  appearance: none;
-  background: var(--accent);
-  border-radius: 50%;
-  width: 18px;
-  height: 18px;
-}
-#seek::-moz-range-thumb {
-  background: var(--accent);
-  border: 0;
+
+.cover img.real-cover {
+  object-fit: cover;
+  opacity: 1;
+  border-radius: inherit;
 }
 
-#clock {
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-footer button {
-  min-width: 32px;
-  min-height: 36px;
-  display: grid;
-  place-items: center;
-  position: relative;
-}
+footer .controls { width: min(45%, 540px); }
+.controls audio { width: 100%; height: 48px; color-scheme: light dark; }
+footer .options { font-size: .85em; }
+.options a { padding: 8px; }
 .track,
 .track > div {
   min-width: 0;
@@ -80,37 +48,12 @@ footer button {
     flex-wrap: wrap;
     gap: 0;
   }
-  footer .options {
-    width: 100%;
-    justify-content: space-between;
-  }
-  .options input {
-    width: 32vw;
-  }
-  .controls img {
-    width: 19px;
-  }
-  .controls {
-    gap: 2px;
-  }
-  .track {
-    width: 38%;
-    gap: 5px;
-  }
-  #clock {
-    font-size: 13px;
-  }
+  footer .controls { order: 1; width: 100%; }
+  footer .options { gap: 2px; }
+  .track { width: auto; gap: 8px; }
 }
 @media (max-width: 600px) {
-  body {
-    grid-template-rows: 108px minmax(0, 1fr) 134px;
-  }
-  .track .cover {
-    display: none;
-  }
-  .track {
-    width: calc(100% - 196px);
-  }
+  body { grid-template-rows: 108px minmax(0, 1fr) 134px; }
 }
 
 h2 a,
@@ -265,19 +208,18 @@ article:hover .cover {
 }
 
 /* Màn hình lớn dùng lại chính các nút của thanh phát. */
-body:has(#player:target) {
+body:has(#player) {
   --queue: clamp(320px, 27vw, 524px);
   --art: min(52vh, 40vw, 536px);
-  --center: calc((100vw - var(--queue)) / 2);
 }
-body:has(#player:target) aside,
-body:has(#player:target) .track {
+body:has(#player) aside,
+body:has(#player) .track {
   display: none;
 }
-body:has(#player:target) #menu {
+body:has(#player) #menu {
   visibility: hidden;
 }
-#player:target {
+#player {
   height: 100%;
   display: grid;
   grid-template-columns: 1fr var(--queue);
@@ -305,43 +247,30 @@ body:has(#player:target) #menu {
   padding: 6px 0;
 }
 #collapse,
-body:has(#player:target) #expand {
+body:has(#player) #expand {
   display: none;
 }
-body:has(#player:target) #collapse {
+body:has(#player) #collapse {
   display: block;
   transform: rotate(180deg);
 }
 @media (min-width: 901px) {
-  body:has(#player:target) {
+  body:has(#player) {
     grid-template-rows: 80px minmax(0, 1fr) 17vh;
   }
-  body:has(#player:target) main,
-  body:has(#player:target) footer {
+  body:has(#player) main,
+  body:has(#player) footer {
     background: var(--page-bg);
   }
-  body:has(#player:target) footer {
+  body:has(#player) footer {
     padding: 0;
   }
-  body:has(#player:target) #seek {
-    width: var(--art);
-    left: var(--center);
-    transform: translateX(-50%);
-  }
-  body:has(#player:target) .controls {
-    width: var(--art);
+  body:has(#player) .controls {
+    width: max(310px, var(--art));
     margin: auto;
     justify-content: space-around;
   }
-  body:has(#player:target) #clock {
-    position: absolute;
-    right: calc(100% - var(--center) - var(--art) / 2);
-    top: -32px;
-  }
-  body:has(#player:target) .controls img {
-    width: clamp(34px, 3vw, 58px);
-  }
-  body:has(#player:target) .options {
+  body:has(#player) .options {
     width: var(--queue);
     height: 100%;
     background: var(--primary-active);
@@ -349,16 +278,13 @@ body:has(#player:target) #collapse {
     gap: 8px;
     justify-content: space-around;
   }
-  body:has(#player:target) .options input {
-    width: 38%;
-  }
   .now {
     padding-bottom: 34px;
   }
 }
 @media (prefers-color-scheme: light) {
   .queue,
-  body:has(#player:target) .options {
+  body:has(#player) .options {
     background: var(--primary);
   }
   .detail {
@@ -368,14 +294,14 @@ body:has(#player:target) #collapse {
   }
 }
 @media (max-width: 900px) {
-  #player:target {
+  #player {
     display: block;
   }
   .now {
     margin: 20px auto;
     width: min(55vw, 280px);
   }
-  body:has(#player:target) .track {
+  body:has(#player) .track {
     display: flex;
   }
   .results {
@@ -410,21 +336,5 @@ body:has(#player:target) #collapse {
   width: clamp(14px, 1.1vw, 22px);
   transform: rotate(-90deg);
 }
-#seek {
-  accent-color: var(--accent);
-}
-@media (min-width: 901px) {
-  body:has(#player:target) .now {
-    padding-bottom: 5vh;
-  }
-  body:has(#player:target) #seek {
-    background-color: transparent;
-  }
-}
-body:has(#player:target) #seek {
-  background-image: linear-gradient(
-    to right,
-    var(--accent) var(--progress),
-    var(--primary) 0
-  );
-}
+
+body:has(#player) .options { justify-content: flex-end; }

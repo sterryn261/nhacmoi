@@ -15,7 +15,7 @@
         type="checkbox"
       />
       <a href="/">Moodzika</a>
-      <a class="search" href="/search.html""
+      <a class="search" href="/search.html"
         >Bạn muốn nghe gì?</a
       >
       <div class="avatar">
@@ -35,7 +35,7 @@
       </nav>
       <div id="playlist-heading">
         <strong>Danh sách phát</strong>
-        <a href="/playlists.html""
+        <a href="/playlists.html"
           ><img src="/assets/home/add.svg"  
         /></a>
       </div>
@@ -53,19 +53,19 @@
             Album
             <h1>TRAP</h1>
             <small
-              ><a href="#artist">RHYDER · 2025</a> · 10 bài hát · 33:10</small
+              ><a href="/artists/DaftPunk.html">RHYDER · 2025</a> · 10 bài hát · 33:10</small
             >
           </div>
         </div>
         <div class="actions">
-          <a href="#player" aria-label="Mở trình phát">▶</a>
+          <a href="/player.html" aria-label="Mở trình phát">▶</a>
           <img src="/assets/home/shuffle.png" alt="Ngẫu nhiên" />
           <span aria-hidden="true">♡</span>
-          <a href="#player" aria-label="Danh sách chờ">•••</a>
+          <a href="/player.html" aria-label="Danh sách chờ">•••</a>
         </div>
         <div class="table-head">#　 Tiêu đề <span>◷</span></div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             1.
             <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
             <small>3:13</small>
@@ -73,7 +73,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             2.
             <span><strong>Thói hư</strong><small>RHYDER</small></span>
             <small>3:08</small>
@@ -81,7 +81,7 @@
           <span aria-hidden="true" class="active">♥</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             3.
             <span><strong>Sao băng</strong><small>RHYDER</small></span>
             <small>3:02</small>
@@ -89,7 +89,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             4.
             <span><strong>Không vấn đề</strong><small>RHYDER</small></span>
             <small>3:02</small>
@@ -97,7 +97,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             5.
             <span><strong>Tên nhạc 6</strong><small>Tên tác giả</small></span>
             <small>3:40</small>
@@ -105,7 +105,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             6.
             <span><strong>Tên nhạc 7</strong><small>Tên tác giả</small></span>
             <small>3:35</small>
@@ -113,7 +113,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             7.
             <span><strong>Tên nhạc 8</strong><small>Tên tác giả</small></span>
             <small>3:30</small>
@@ -121,7 +121,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             8.
             <span><strong>Tên nhạc 9</strong><small>Tên tác giả</small></span>
             <small>3:25</small>
@@ -129,7 +129,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             9.
             <span><strong>Tên nhạc 10</strong><small>Tên tác giả</small></span>
             <small>3:20</small>
@@ -137,7 +137,7 @@
           <span aria-hidden="true">♡</span>
         </div>
         <div class="song">
-          <a class="song-info" href="#player">
+          <a class="song-info" href="/player.html">
             10.
             <span><strong>Tên nhạc 11</strong><small>Tên tác giả</small></span>
             <small>3:15</small>
@@ -147,64 +147,20 @@
       </div>
 
     </main>
-    <footer>
-      <input
-        id="seek"
-        type="range"
-        disabled
-        min="0"
-        max="245"
-        step="0.1"
-        value="98"
-        aria-label="Tua bài hát"
-      />
+    <footer aria-label="Trình phát nhạc">
       <div class="controls">
-        <button disabled id="prev" aria-label="Bài trước" title="Bài trước">
-          <img src="/assets/home/prev.svg"  />
-        </button>
-        <button disabled id="play" aria-label="Phát" title="Phát">
-          <img src="/assets/home/play.svg"  />
-        </button>
-        <button disabled id="next" aria-label="Bài sau" title="Bài sau">
-          <img src="/assets/home/next.svg"  />
-        </button>
-        <span id="clock">01:38 / 04:05</span>
+        <audio controls preload="metadata" aria-label="Lithium – Nirvana">
+          <source src="/assets/audio/Nevermind%201991%20-%20Lithium.mp3" type="audio/mpeg" />
+          Trình duyệt không hỗ trợ phát nhạc.
+        </audio>
       </div>
-      <a class="track" href="#player">
-        <div class="cover"><img src="/assets/home/cover.png"  /></div>
-        <div>
-          <strong>Tên nhạc</strong>
-          <p>Tên tác giả</p>
-        </div>
+      <a class="track" href="/player.html">
+        <div class="cover"><img class="real-cover" src="/assets/images/NirvanaNevermindalbumcover.jpg" alt="Bìa album Nevermind" /></div>
+        <div><strong>Lithium</strong><p>Nirvana</p></div>
       </a>
       <div class="options">
-        <input
-          id="volume"
-          type="range"
-          disabled
-          value="40"
-          aria-label="Âm lượng"
-        />
-        <button disabled id="mute" aria-label="Tắt tiếng" title="Tắt tiếng">
-          <img src="/assets/home/volume.svg"  />
-        </button>
-        <button disabled id="repeat" aria-label="Lặp lại" title="Lặp lại">
-          <img src="/assets/home/repeat.svg"  />
-        </button>
-        <button
-          disabled
-          id="shuffle"
-          aria-label="Ngẫu nhiên"
-          title="Ngẫu nhiên"
-        >
-          <img src="/assets/home/shuffle.png"  />
-        </button>
-        <a id="expand" href="#player" aria-label="Mở trình phát"
-          ><img src="/assets/home/expand.svg"  
-        /></a>
-        <a id="collapse" href="#home" aria-label="Thu nhỏ về trang chủ"
-          ><img src="/assets/home/expand.svg"  
-        /></a>
+        <a href="/player.html" target="_blank" rel="noopener">Mở tab riêng</a>
+        <a id="expand" href="/player.html" aria-label="Mở trình phát"><img src="/assets/home/expand.svg" alt="" /></a>
       </div>
     </footer>
   </body>
