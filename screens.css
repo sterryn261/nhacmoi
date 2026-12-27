@@ -7,7 +7,7 @@
 .active,
 body:has(#library) nav a[href="/library.html"],
 body:has(#discover) nav a[href="/discover.html"],
-body:has(#home) nav a[href="/"] {
+body:has(#home) nav a[href="/index.html"] {
   color: var(--accent);
 }
 
