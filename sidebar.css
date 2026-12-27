@@ -1,0 +1,48 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+
+  width: 13em;
+  height: 80vh;
+
+  padding: 0.5em 1em;
+
+  background: var(--primary);
+}
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+.sidebar a img {
+  width: 1.6em;
+  height: 1.6em;
+}
+.sidebar .divider {
+  height: 2px;
+
+  background: var(--primary-disabled);
+}
+.sidebar .playlists-title {
+  font: var(--font-primary-bold);
+}
+.sidebar .playlists {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  margin-left: 0.5em;
+}
+
+.sidebar .playlist {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.8em;
+}
+.sidebar .playlist img {
+  width: 1.8em;
+  height: 1.8em;
+
+  border-radius: 10px;
+}
