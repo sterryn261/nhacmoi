@@ -41,15 +41,6 @@ h2 a {
   gap: 2px;
 }
 .round .cover,
-.profile:not(:has(.real-cover))::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("/assets/home/cover.png") center / contain no-repeat;
-  opacity: .3;
-  z-index: -1;
-}
-.profile p { font-size: clamp(16px, 1.7vw, 32px); }
 .profile .cover {
   border-radius: 50%;
   overflow: hidden;
@@ -188,7 +179,7 @@ article:hover .cover {
 }
 .results {
   display: grid;
-  grid-template-columns: 36% 1fr;
+  grid-template-columns: min(38%, 532px) 1fr;
   gap: 4vw;
   margin: 2vw 4vw 3vw 2vw;
 }
@@ -200,16 +191,23 @@ article:hover .cover {
 #search { padding-left: 3vw; }
 .top-result {
   display: block;
-  padding: 2.3vw;
+  padding: min(7.9%, 42px) min(8.84%, 47px) min(5.64%, 30px);
   background: var(--primary);
   border-radius: 12px;
+  font-weight: 700;
+  line-height: 1.22;
+  color: var(--secondary-active);
 }
 .top-result .cover {
-  width: 6.5vw;
-  margin-bottom: 1.4vw;
+  width: min(28.31%, 124px);
+  margin-bottom: min(5.48%, 24px);
 }
 .top-result h2 {
   margin-bottom: 4px;
+  color: var(--secondary);
+}
+.top-result:hover h2 {
+  color: var(--accent);
 }
 
 /* Màn hình lớn dùng lại chính các nút của thanh phát. */
