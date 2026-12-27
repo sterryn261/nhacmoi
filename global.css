@@ -2,6 +2,12 @@
 :root {
   /* Biến màu sắc với biến font chữ */
   --font-sans: Arial, Helvetica, sans-serif;
+  --font-primary: 22px var(--font-sans);
+  --font-primary-bold: 600 22px var(--font-sans);
+  --font-secondary: 18px var(--font-sans);
+  --font-artist-name: 600 16px var(--font-sans);
+  --font-album-name: 600 96px var(--font-sans);
+  --font-header: 600 24px (var(--font-sans));
 
   --primary: #1e1e1e;
   --primary-hover: #353535;
@@ -23,7 +29,7 @@
   --error: #df2424;
   --complete: #29bf24;
 
-  font-family: var(--font-sans);
+  font: var(--font-primary);
 }
 
 /* Dark mode */
@@ -82,6 +88,8 @@ body {
   min-height: 100dvh;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+
+  background: var(--primary-hover);
 }
 h1,
 h2,
@@ -112,4 +120,16 @@ select {
 button,
 [role="button"] {
   cursor: pointer;
+}
+
+a {
+  color: var(--secondary);
+  text-underline-offset: 0.2em;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px var(--accent);
 }
