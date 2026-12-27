@@ -22,7 +22,7 @@ a {
 a:hover { color: var(--accent); }
 img { display: block; }
 
-header, footer, nav a, #playlists, li, h2, footer > div, .track {
+header, footer, nav a, #playlist-heading, li, h2, footer > div, .track {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -51,19 +51,23 @@ header a {
   font-weight: bold;
 }
 
-header input[type="search"] {
+header .search {
+  display: flex;
+  align-items: center;
+  font-weight: normal;
   width: min(40vw, 542px);
   margin: auto;
   border: 0;
   border-radius: 24px;
   height: 40px;
+  flex-shrink: 0;
   padding: 0 18px 0 40px;
   color: var(--primary);
   background: var(--secondary) url("assets/home/search.svg") 12px center no-repeat;
   font-size: 18px;
 }
 
-header input[type="search"]::placeholder { color: inherit; }
+
 .avatar {
   width: 54px;
   height: 54px;
@@ -82,7 +86,7 @@ aside {
 nav { border-bottom: 1px solid var(--primary-hover); padding-bottom: 4px; }
 nav a { height: 59px; padding-left: 16px; }
 nav img { width: 24px; }
-#playlists { justify-content: space-between; margin: 20px 0 10px 16px; }
+#playlist-heading { justify-content: space-between; margin: 20px 0 10px 16px; }
 ul { margin: 0 0 0 16px; padding: 0; }
 li { min-height: 55px; overflow-wrap: anywhere; }
 li::before {
@@ -97,9 +101,13 @@ main {
   grid-column: 2;
   overflow: auto;
   background: var(--page-bg);
-  padding: 37px 0 36px var(--gap);
+
   scrollbar-width: thin;
 }
+
+/* Đường dẫn #... chọn màn hình. Khi chưa chọn, hiển thị trang chủ. */
+.page { display: none; padding: clamp(24px, 2.5vw, 37px) 0 36px var(--gap); min-height: 100%; }
+.page:target, main:not(:has(.page:target)) #home { display: block; }
 
 section + section { margin-top: 22px; }
 h2 {
@@ -141,8 +149,8 @@ footer { position: relative; padding-top: 7px; }
 
 @media (prefers-color-scheme: light) {
   body { --page-bg: var(--primary-disabled); }
-  header input[type="search"] { background-color: var(--primary-hover); color: var(--secondary); }
-  #menu, h2 img, #playlists img, nav img, .controls img, .options img { filter: invert(1); }
+  header .search { background-color: var(--primary-hover); color: var(--secondary); }
+  #menu, h2 img, #playlist-heading img, nav img, .controls img, .options img { filter: invert(1); }
 }
 
 @media (max-width: 1100px) {
@@ -154,7 +162,6 @@ footer { position: relative; padding-top: 7px; }
   body { grid-template-rows: 68px minmax(0, 1fr) 80px; }
   body:has(#menu:checked) aside { display: block; }
   aside { display: none; position: fixed; inset: 68px auto 80px 0; z-index: 1; }
-  main { padding-top: 24px; }
   .avatar { width: 36px; height: 36px; }
   header a { font-size: 24px; }
   
@@ -165,7 +172,7 @@ footer { position: relative; padding-top: 7px; }
 @media (max-width: 600px) {
   body { grid-template-rows: 108px minmax(0, 1fr) 80px; }
   header { flex-wrap: wrap; gap: 4px 12px; padding-bottom: 8px; }
-  header input[type="search"] { order: 1; width: 100%; font-size: 16px; }
+  header .search { order: 1; width: 100%; font-size: 16px; }
   .avatar { margin-left: auto; margin-right: 6px; }
   aside { top: 108px; }
 
