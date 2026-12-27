@@ -3,15 +3,15 @@
   /* Biến màu sắc với biến font chữ */
   --font-sans: Arial, Helvetica, sans-serif;
 
-  --primary: #fbfbfb;
-  --primary-hover: #d1d1d1;
-  --primary-active: #a1a1a1;
-  --primary-disabled: #f0f0f0;
+  --primary: #1e1e1e;
+  --primary-hover: #353535;
+  --primary-active: #101010;
+  --primary-disabled: #717171;
 
-  --secondary: #1e1e1e;
-  --secondary-hover: #353535;
-  --secondary-active: #101010;
-  --secondary-disabled: #717171;
+  --secondary: #fbfbfb;
+  --secondary-hover: #d1d1d1;
+  --secondary-active: #a1a1a1;
+  --secondary-disabled: #f0f0f0;
 
   --accent: #5ad8cc;
   --accent-hover: #65e6da;
@@ -28,17 +28,17 @@
 
 /* Dark mode */
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
   :root {
-    --primary: #1e1e1e;
-    --primary-hover: #353535;
-    --primary-active: #101010;
-    --primary-disabled: #717171;
+    --primary: #fbfbfb;
+    --primary-hover: #d1d1d1;
+    --primary-active: #a1a1a1;
+    --primary-disabled: #f0f0f0;
 
-    --secondary: #fbfbfb;
-    --secondary-hover: #d1d1d1;
-    --secondary-active: #a1a1a1;
-    --secondary-disabled: #f0f0f0;
+    --secondary: #1e1e1e;
+    --secondary-hover: #353535;
+    --secondary-active: #101010;
+    --secondary-disabled: #717171;
   }
 }
 
