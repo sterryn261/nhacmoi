@@ -1,11 +1,59 @@
-<html lang="en">
+﻿<!doctype html>
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ | Moodzika</title>
     <link rel="stylesheet" href="global.css" />
-    <title>NhacMoi</title>
+    <link rel="stylesheet" href="trangchu.css" />
+    <link rel="stylesheet" href="screens.css" />
+    <script src="player.js" defer></script>
+    <script src="screens.js" defer></script>
   </head>
   <body>
-    <p>Hello</p>
+    <!-- Thanh đầu trang và điều hướng tạm trong lúc chờ component chung -->
+    <header>
+      <input id="menu" type="checkbox" aria-label="Ẩn hoặc hiện menu" aria-controls="sidebar" />
+      <a href="#home">Moodzika</a>
+      <input type="search" placeholder="Bạn muốn nghe gì?" aria-label="Tìm kiếm, nhấn Enter để xem kết quả" />
+      <div class="avatar"><img src="assets/home/spy.png" alt="Ảnh đại diện" /></div>
+    </header>
+
+    <aside id="sidebar">
+      <nav>
+        <a href="#home" aria-current="page"><img src="assets/home/home.svg" alt="" />Trang chủ</a>
+        <a href="#discover"><img src="assets/home/explore.svg" alt="" />Khám phá</a>
+        <a href="#library"><img src="assets/home/library.svg" alt="" />Thư viện</a>
+      </nav>
+      <div id="playlists">
+        <strong>Danh sách phát</strong>
+        <button id="add" aria-label="Thêm danh sách phát"><img src="assets/home/add.svg" alt="" /></button>
+      </div>
+      <ul id="lists"></ul>
+    </aside>
+
+    <main tabindex="-1"></main>
+    <audio id="audio" preload="metadata"></audio>
+    <footer aria-label="Trình phát nhạc">
+      <input id="seek" type="range" min="0" max="245" step="0.1" value="0" aria-label="Tua bài hát" />
+      <div class="controls">
+        <button id="prev" aria-label="Bài trước" title="Bài trước"><img src="assets/home/prev.svg" alt="" /></button>
+        <button id="play" aria-label="Phát" title="Phát"><img src="assets/home/play.svg" alt="" /></button>
+        <button id="next" aria-label="Bài sau" title="Bài sau"><img src="assets/home/next.svg" alt="" /></button>
+        <time id="clock"></time>
+      </div>
+      <a class="track" href="#player">
+        <div class="cover"><img src="assets/home/cover.png" alt="" /></div>
+        <div><strong id="title"></strong><p id="artist"></p></div>
+      </a>
+      <div class="options">
+        <input id="volume" type="range" value="40" aria-label="Âm lượng" />
+        <button id="mute" aria-label="Tắt tiếng" title="Tắt tiếng"><img src="assets/home/volume.svg" alt="" /></button>
+        <button id="repeat" aria-label="Lặp lại" title="Lặp lại"><img src="assets/home/repeat.svg" alt="" /></button>
+        <button id="shuffle" aria-label="Ngẫu nhiên" title="Ngẫu nhiên"><img src="assets/home/shuffle.png" alt="" /></button>
+        <button id="expand" aria-label="Mở trình phát" title="Mở trình phát"><img src="assets/home/expand.svg" alt="" /></button>
+      </div>
+    </footer>
+    <div id="notice" role="status" hidden></div>
   </body>
 </html>
