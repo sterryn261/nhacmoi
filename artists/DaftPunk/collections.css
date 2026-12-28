@@ -1,0 +1,18 @@
+/* Tuyển tập */
+#collections {
+  --list-spacing: 25px;
+}
+
+#collections article .cover img {
+  border-radius: 5px;
+}
+
+#collections article p a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 680px) {
+  #collections {
+    --list-spacing: 12px;
+  }
+}
