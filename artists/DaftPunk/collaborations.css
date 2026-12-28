@@ -1,0 +1,19 @@
+/* Bản hợp tác */
+#collaborations {
+  --list-spacing: 20px;
+}
+
+#collaborations article p {
+  max-width: none;
+  text-wrap: pretty;
+}
+
+#collaborations article p a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 680px) {
+  #collaborations {
+    --list-spacing: 10px;
+  }
+}
