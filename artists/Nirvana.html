@@ -9,11 +9,12 @@
     <link rel="stylesheet" href="/sidebar.css" />
     <link rel="stylesheet" href="/player.css" />
     <link rel="stylesheet" href="/content.css" />
+    <link rel="stylesheet" href="/artists/artist.css" />
   </head>
   <body>
     <header>
       <div class="left-side">
-        <img src="/assets/svgs/menu.svg" alt="Hiện / Ẩn thanh bên" />
+        <input id="menu" type="checkbox" aria-label="Hiện / ẩn thanh bên" />
         <a href="/index.html">Moodzika</a>
       </div>
       <form action="/search.html">
@@ -69,7 +70,7 @@
       </div>
       <main>
         <div id="artist" class="page">
-          <div class="hero profile">
+          <div class="hero profile nirvana">
             <div class="cover">
               <img
                 class="real-cover"
