@@ -1,0 +1,30 @@
+.page {
+  position: relative;
+  padding: 0 2em;
+}
+.page section {
+  margin-bottom: 2em;
+}
+/* Tiêu đề */
+.page h2 a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  margin-bottom: 0.5em;
+}
+.page .albums {
+  display: flex;
+  flex-direction: row;
+  gap: 2em;
+
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.page .albums .cover {
+  border-radius: 10px;
+  height: 10em;
+  width: 10em;
+}
