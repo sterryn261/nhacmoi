@@ -4,22 +4,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moodzika</title>
-    <link rel="stylesheet" href="global.css" />
-    <link rel="stylesheet" href="trangchu.css" />
-    <link rel="stylesheet" href="screens.css" />
+    <link rel="stylesheet" href="/global.css" />
+    <link rel="stylesheet" href="/header.css" />
+    <link rel="stylesheet" href="/sidebar.css" />
+    <link rel="stylesheet" href="/player.css" />
+    <link rel="stylesheet" href="/content.css" />
+    <link rel="stylesheet" href="/recommendations.css" />
+
   </head>
   <body>
-    <header>
-      <input id="menu" aria-label="Menu" type="checkbox" />
-      <a href="/index.html">Moodzika</a>
-      <a class="search" href="/search.html">Bạn muốn nghe gì?</a>
-      <div class="avatar">
-        <img src="/assets/svgs/spy.png" alt="Ảnh đại diện" />
+<header>
+      <div class="left-side">
+        <img src="/assets/svgs/menu.svg" alt="Hiện / Ẩn thanh bên" />
+        <a href="/index.html">Moodzika</a>
       </div>
+      <form action="/search.html">
+        <input type="submit" value="" />
+        <input id="search" type="text" placeholder="Bạn muốn nghe gì?" />
+      </form>
+      <div class="avatar" title="sai đẹp chiêu"></div>
     </header>
-
-    <aside id="sidebar">
-      <nav>
+    <div class="content">
+      <div class="sidebar">
         <a href="/index.html"><img src="/assets/svgs/home.svg" />Trang chủ</a>
         <a href="/discover.html"
           ><img src="/assets/svgs/explore.svg" />Khám phá</a
@@ -27,18 +33,38 @@
         <a href="/library.html"
           ><img src="/assets/svgs/library.svg" />Thư viện</a
         >
-      </nav>
-      <div id="playlist-heading">
-        <strong>Danh sách phát</strong>
-        <a href="/playlists.html"><img src="/assets/svgs/add.svg" /></a>
+        <span class="divider"> </span>
+        <a class="playlists-title" href="/playlists.html"
+          >Danh sách phát <img src="/assets/svgs/add.svg"
+        /></a>
+        <div class="playlists">
+          <div class="playlist">
+            <img
+              src="/assets/images/Nirvana Band cover.jpg"
+              width="200"
+              height="200"
+            />
+            <a href="/playlists/list-0.html">Bài hát đã thích</a>
+          </div>
+          <div class="playlist">
+            <img
+              src="/assets/images/Nirvana Band cover.jpg"
+              width="200"
+              height="200"
+            />
+            <a href="/playlists/list-1.html">nhạc đen</a>
+          </div>
+          <div class="playlist">
+            <img
+              src="/assets/images/Nirvana Band cover.jpg"
+              width="200"
+              height="200"
+            />
+            <a href="/playlists/list-2.html">nhạc vàng</a>
+          </div>
+        </div>
       </div>
-      <ul>
-        <li><a href="/playlists/list-0.html">Bài hát đã thích</a></li>
-        <li><a href="/playlists/list-1.html">nhạc đen</a></li>
-        <li><a href="/playlists/list-2.html">nhạc vàng</a></li>
-      </ul>
-    </aside>
-    <main>
+      <main>
       <div
         id="playlists"
         class="page"
@@ -176,38 +202,39 @@
         </div>
       </div>
     </main>
-    <footer aria-label="Trình phát nhạc mẫu">
-      <span class="timeline" aria-hidden="true"></span>
+    <div class="player">
+      <span class="timeline"></span>
       <div class="controls">
-        <img id="prev" src="/assets/svgs/prev.svg" alt="Bài trước" />
-        <a href="/player.html" aria-label="Mở trình phát"
-          ><img src="/assets/svgs/play.svg" alt=""
-        /></a>
-        <img src="/assets/svgs/next.svg" alt="Bài sau" />
+        <img class="prev" src="/assets/svgs/prev.svg" alt="Bài trước" />
+        <img src="/assets/svgs/play.svg" alt="Phát" />
+        <img class="next" src="/assets/svgs/next.svg" alt="Bài sau" />
         <span id="clock">01:43 / 04:17</span>
       </div>
-      <a class="track" href="/player.html">
-        <div class="cover">
-          <img
-            class="real-cover"
-            src="/assets/images/NirvanaNevermindalbumcover.jpg"
-            alt="Nevermind"
-          />
-        </div>
+      <div class="track">
+        <a href="/player.html">
+          <div class="cover">
+            <img
+              src="/assets/images/NirvanaNevermindalbumcover.jpg"
+              alt="Nevermind"
+              width="30px"
+              height="30px"
+            />
+          </div>
+        </a>
         <div>
-          <strong>Lithium</strong>
-          <p>Nirvana</p>
+          <a href="album.html" class="song-name">Lithium</a> <br />
+          <a href="artists/Nirvana.html" class="artist">Nirvana</a>
         </div>
-      </a>
+      </div>
       <div class="options">
-        <span class="volume" aria-hidden="true"></span>
-        <img id="mute" src="/assets/svgs/volume.svg" alt="Âm lượng" />
-        <img src="/assets/svgs/repeat.svg" alt="Lặp lại" />
-        <img id="shuffle" src="/assets/svgs/shuffle.png" alt="Ngẫu nhiên" />
-        <a id="expand" href="/player.html" aria-label="Mở rộng"
-          ><img src="/assets/svgs/expand.svg" alt=""
+        <span class="volume"></span>
+        <img src="/assets/svgs/volume.svg" alt="Âm lượng" />
+        <img class="repeat" src="/assets/svgs/repeat.svg" alt="Lặp lại" />
+        <img src="/assets/svgs/shuffle.png" alt="Trộn bài" />
+        <a class="expand" href="/player.html" aria-label="Mở rộng"
+          ><img src="/assets/svgs/expand.svg"
         /></a>
       </div>
-    </footer>
+    </div>
   </body>
 </html>
