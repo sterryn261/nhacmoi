@@ -1,0 +1,525 @@
+@font-face {
+  font-family: Inter;
+  font-weight: 400;
+  src: url("../assets/player-expanded/inter-400.ttf");
+}
+
+@font-face {
+  font-family: Inter;
+  font-weight: 600;
+  src: url("../assets/player-expanded/inter-600.ttf");
+}
+
+@font-face {
+  font-family: Inter;
+  font-weight: 700;
+  src: url("../assets/player-expanded/inter-700.ttf");
+}
+
+body {
+  --primary: #1e1e1e;
+  --secondary: #fbfbfb;
+  --rail: clamp(234px, 15.417vw, 296px);
+  --gutter: clamp(16px, 2.61vw, 50px);
+
+  background: #353535;
+
+  font-family: Inter, sans-serif;
+}
+
+header {
+  padding-inline: clamp(12px, 1.46vw, 28px);
+
+  height: 80px;
+}
+
+.left-side {
+  gap: 22px;
+
+  width: 239px;
+}
+
+header a {
+  font: 700 32px Inter, sans-serif;
+}
+
+#menu {
+  margin: 0;
+
+  background: url("../assets/player-expanded/menu.svg") center / contain no-repeat;
+
+  appearance: none;
+  cursor: pointer;
+  width: 42px;
+  height: 42px;
+}
+
+header input[type="text"] {
+  color: #353535;
+
+  font: 18px Inter, sans-serif;
+
+  width: min(46vw, 680px);
+  height: 39px;
+}
+
+header .avatar {
+  width: 54px;
+  height: 54px;
+  background-size: cover;
+}
+
+.sidebar {
+  margin-top: 80px;
+
+  width: var(--rail);
+  height: calc(100dvh - 177px);
+  overflow-y: auto;
+}
+
+.player {
+  height: 97px;
+}
+
+body:has(#menu:checked) .sidebar {
+  display: none;
+}
+
+body:has(#menu:checked) main {
+  left: 0;
+}
+
+main {
+  inset: 80px 0 97px var(--rail);
+
+  padding: 0 0 24px;
+
+  width: auto;
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+/* Hồ sơ nghệ sĩ */
+.profile {
+  --banner: url("../assets/artists/banner.png");
+
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  gap: min(5vw, 83px);
+
+  padding: 0 16px 15px min(6vw, 101px);
+
+  background: linear-gradient(to top, #353535 8.173%, #e3e3e3 68.269%);
+
+  height: clamp(300px, 24.22vw, 465px);
+}
+
+.profile::before {
+  position: absolute;
+  inset: 0;
+
+  background: var(--banner) 50% 16.725% / 128.59% 300% no-repeat;
+
+  content: "";
+  opacity: 0.5;
+  z-index: -1;
+}
+
+.nirvana {
+  --banner: url("../assets/images/Nirvana%20Band%20cover.jpg");
+}
+
+.nirvana::before {
+  background-position: center;
+  background-size: cover;
+  opacity: 0.25;
+}
+
+.cover img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.profile .cover {
+  flex: none;
+
+  width: min(20vw, 310px);
+}
+
+.profile img {
+  border-radius: 50%;
+}
+
+.profile h1 {
+  color: #1e1e1e;
+
+  font: 600 clamp(42px, 5vw, 96px)/1.21 Inter, sans-serif;
+}
+
+.profile:not(.nirvana) h1::after {
+  display: inline-block;
+
+  margin-left: 18px;
+
+  background: url("../assets/artists/info.svg") center / contain no-repeat;
+
+  content: "";
+  width: 25px;
+  height: 25px;
+  vertical-align: top;
+}
+
+.profile p {
+  color: #1e1e1e;
+
+  font: clamp(17px, 1.67vw, 32px)/1.25 var(--font-sans);
+}
+
+.tabs {
+  display: flex;
+  gap: clamp(28px, 4.7vw, 90px);
+
+  padding-inline: min(6vw, 109px);
+
+  border-bottom: 1px solid #717171;
+
+  margin-left: 14px;
+
+  height: clamp(70px, 5vw, 96px);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.tabs a {
+  display: flex;
+  align-items: center;
+
+  padding: 12px 8px 0;
+
+  border-bottom: 5px solid transparent;
+
+  color: #a1a1a1;
+
+  font-size: clamp(16px, 1.15vw, 22px);
+  white-space: nowrap;
+}
+
+.tabs a:hover,
+.tabs .active {
+  border-bottom-color: var(--accent);
+
+  color: var(--secondary);
+}
+
+/* Bài hát */
+.page h2 {
+  margin: 44px 0 22px calc(var(--gutter) + 31px);
+
+  font: 500 24px/29px Inter, sans-serif;
+}
+
+.song,
+.song-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.song {
+  padding: 12px 24px;
+
+  border-radius: 8px;
+
+  margin-left: var(--gutter);
+
+  width: min(1464px, 100% - 2 * var(--gutter));
+}
+
+.song:hover,
+.song:focus-within {
+  background: #ffffff12;
+}
+
+.song-info {
+  flex: 1;
+
+  font-size: 22px;
+  line-height: 27px;
+
+  min-width: 0;
+}
+
+.song-info .cover {
+  flex: none;
+
+  width: 58px;
+}
+
+.number {
+  flex: none;
+
+  text-align: right;
+
+  width: 29px;
+}
+
+.song-info strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  overflow-wrap: anywhere;
+}
+
+.song-info small {
+  display: block;
+
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.song-info > small {
+  margin-left: auto;
+}
+
+.song input {
+  flex: none;
+
+  margin: 0;
+
+  background: url("../assets/album/heart.svg") center / contain no-repeat;
+
+  appearance: none;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+}
+
+.song input:checked {
+  background-image: url("../assets/album/liked.svg");
+}
+
+/* Album và đĩa đơn */
+.albums {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+  gap: 34px;
+
+  padding: 34px min(3vw, 31px);
+}
+
+.albums img {
+  border-radius: 9px;
+}
+
+.albums h3 {
+  margin-block: 12px 5px;
+
+  font: 400 22px/27px Inter, sans-serif;
+}
+
+.albums a:hover,
+.albums a:hover h3 {
+  color: var(--accent);
+}
+
+@media (max-width: 1050px) {
+  .player #clock {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  main {
+    left: 0;
+  }
+
+  .sidebar,
+  .player .options {
+    display: none;
+  }
+
+  body:has(#menu:checked) .sidebar {
+    display: flex;
+  }
+}
+
+@media (max-width: 680px) {
+  .left-side {
+    gap: 4px;
+
+    width: auto;
+  }
+
+  header a {
+    font-size: 20px;
+  }
+
+  header .avatar,
+  .player .track .cover {
+    display: none;
+  }
+
+  header input[type="text"] {
+    font-size: 14px;
+
+    width: 38vw;
+  }
+
+  .profile {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 22px 8px;
+
+    text-align: center;
+
+    height: auto;
+  }
+
+  .profile::before {
+    background-position: center;
+    background-size: cover;
+    opacity: 0.22;
+  }
+
+  .profile .cover {
+    width: 140px;
+  }
+
+  .profile h1,
+  .profile p {
+    color: white;
+
+    text-shadow: 0 1px 5px #101010;
+  }
+
+  .profile:not(.nirvana) h1::after {
+    display: none;
+  }
+
+  .tabs {
+    gap: 12px;
+
+    padding-inline: 8px;
+
+    margin: 0;
+  }
+
+  .page h2 {
+    margin: 24px 16px 12px;
+  }
+
+  .song {
+    padding-inline: 0;
+  }
+
+  .song-info,
+  .albums h3 {
+    font-size: 17px;
+    line-height: 22px;
+  }
+
+  .song-info small,
+  .albums p {
+    font-size: 15px;
+  }
+
+  .albums {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+
+    padding: 20px 16px;
+  }
+
+  .player {
+    padding-inline: 12px;
+  }
+}
+
+/* Danh sách tác phẩm trong Tuyển tập và Bản hợp tác */
+:is(#collections, #collaborations) .albums {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+
+  padding: var(--list-spacing) 0 0;
+
+  margin-left: var(--gutter);
+
+  width: min(1464px, 100% - 2 * var(--gutter));
+  counter-reset: track;
+}
+
+:is(#collections, #collaborations) article {
+  display: grid;
+  grid-template-columns: 29px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 11px;
+
+  padding: 12px clamp(4px, 1.25vw, 24px);
+
+  border-radius: 8px;
+
+  counter-increment: track;
+}
+
+:is(#collections, #collaborations) article::before {
+  grid-row: 1 / 3;
+
+  font-size: clamp(16px, 1.4vw, 22px);
+  text-align: right;
+
+  content: counter(track) ".";
+}
+
+:is(#collections, #collaborations) article:is(:hover, :focus-within) {
+  background: #ffffff12;
+}
+
+:is(#collections, #collaborations) article > a {
+  position: relative;
+
+  padding-left: 66px;
+}
+
+:is(#collections, #collaborations) article .cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 54px;
+}
+
+:is(#collections, #collaborations) h3 {
+  margin: 0 0 5px;
+
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+:is(#collections, #collaborations) article p {
+  grid-column: 2;
+
+  padding-left: 66px;
+
+  line-height: 22px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 680px) {
+  :is(#collections, #collaborations) article .cover {
+    width: 46px;
+  }
+
+  :is(#collections, #collaborations) article > a,
+  :is(#collections, #collaborations) article p {
+    padding-left: 56px;
+  }
+}

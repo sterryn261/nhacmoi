@@ -1,0 +1,62 @@
+/* Đĩa đơn và đĩa mở rộng */
+#singles .albums {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 230px;
+  align-items: start;
+  gap: 33px;
+
+  padding: 34px 30px 24px;
+
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: 30px;
+  scroll-snap-type: x proximity;
+  scrollbar-color: var(--secondary-active) transparent;
+  scrollbar-width: thin;
+}
+
+#singles article {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+#singles article > a {
+  display: block;
+
+  border-radius: 9px;
+}
+
+#singles h3 {
+  display: -webkit-box;
+
+  margin-block: 11px 4px;
+
+  text-wrap: wrap;
+  overflow-wrap: anywhere;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+#singles article p {
+  line-height: 22px;
+  text-wrap: pretty;
+}
+
+@media (max-width: 680px) {
+  #singles .albums {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 14px;
+
+    padding: 20px 16px;
+
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  #singles h3 {
+    margin-block: 8px 2px;
+  }
+}
