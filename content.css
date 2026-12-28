@@ -9,3 +9,7 @@ main {
 
   overflow-x: scroll;
 }
+
+.expanded-player main {
+  padding-left: 0;
+}

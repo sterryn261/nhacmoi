@@ -11,52 +11,57 @@
     <link rel="stylesheet" href="/content.css" />
   </head>
   <body>
-<header>
+    <header>
       <div class="left-side">
         <img src="/assets/svgs/menu.svg" alt="Hiện / Ẩn thanh bên" />
         <a href="/index.html">Moodzika</a>
       </div>
       <form action="/search.html">
-        <input type="submit" value="" />
-        <input id="search" type="text" placeholder="Bạn muốn nghe gì?" />
+        <input type="submit" value="" aria-label="Tìm kiếm" />
+        <input id="search-input" type="text" placeholder="Bạn muốn nghe gì?" />
       </form>
       <div class="avatar" title="sai đẹp chiêu"></div>
     </header>
     <div class="content">
       <div class="sidebar">
-        <a href="/index.html"><img src="/assets/svgs/home.svg" />Trang chủ</a>
-        <a href="/discover.html"
-          ><img src="/assets/svgs/explore.svg" />Khám phá</a
-        >
-        <a href="/library.html"
-          ><img src="/assets/svgs/library.svg" />Thư viện</a
-        >
+        <a href="/index.html">
+          <img src="/assets/svgs/home.svg" alt="" />Trang chủ
+        </a>
+        <a href="/discover.html">
+          <img src="/assets/svgs/explore.svg" alt="" />Khám phá
+        </a>
+        <a href="/library.html">
+          <img src="/assets/svgs/library.svg" alt="" />Thư viện
+        </a>
         <span class="divider"> </span>
-        <a class="playlists-title" href="/playlists.html"
-          >Danh sách phát <img src="/assets/svgs/add.svg"
-        /></a>
+        <a class="playlists-title" href="/playlists.html">
+          Danh sách phát <img src="/assets/svgs/add.svg" alt="" />
+        </a>
         <div class="playlists">
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana Band cover.jpg"
+              src="/assets/images/Nirvana%20Band%20cover.jpg"
               width="200"
               height="200"
+              alt=""
             />
             <a href="/playlists/list-0.html">Bài hát đã thích</a>
           </div>
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana Band cover.jpg"
+              src="/assets/images/Nirvana%20Band%20cover.jpg"
               width="200"
               height="200"
+              alt=""
             />
             <a href="/playlists/list-1.html">nhạc đen</a>
           </div>
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana Band cover.jpg"
+              src="/assets/images/Nirvana%20Band%20cover.jpg"
               width="200"
               height="200"
+              alt=""
             />
             <a href="/playlists/list-2.html">nhạc vàng</a>
           </div>
@@ -199,7 +204,9 @@
           </article>
         </div>
       </div>
-    </main>
+      </main>
+    </div>
+
     <div class="player">
       <span class="timeline"></span>
       <div class="controls">
@@ -214,14 +221,14 @@
             <img
               src="/assets/images/NirvanaNevermindalbumcover.jpg"
               alt="Nevermind"
-              width="30px"
-              height="30px"
+              width="30"
+              height="30"
             />
           </div>
         </a>
         <div>
-          <a href="album.html" class="song-name">Lithium</a> <br />
-          <a href="artists/Nirvana.html" class="artist">Nirvana</a>
+          <a href="/album.html" class="song-name">Lithium</a> <br />
+          <a href="/artists/Nirvana.html" class="artist">Nirvana</a>
         </div>
       </div>
       <div class="options">
@@ -230,8 +237,7 @@
         <img class="repeat" src="/assets/svgs/repeat.svg" alt="Lặp lại" />
         <img src="/assets/svgs/shuffle.png" alt="Trộn bài" />
         <a class="expand" href="/player.html" aria-label="Mở rộng"
-          ><img src="/assets/svgs/expand.svg"
-        /></a>
+          ><img src="/assets/svgs/expand.svg" alt="" /></a>
       </div>
     </div>
   </body>

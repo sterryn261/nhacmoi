@@ -75,10 +75,16 @@
   width: 1.5em;
   height: 1.5em;
 }
-.player .expand img {
-  transform: rotate(270deg);
+.player .expand img,
+.player .collapse img {
   width: 1em;
   height: 2em;
+}
+.player .expand img {
+  transform: rotate(270deg);
+}
+.player .collapse img {
+  transform: rotate(90deg);
 }
 .player .repeat {
   height: 2em;
