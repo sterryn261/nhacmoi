@@ -68,31 +68,78 @@
         </div>
       </div>
       <main>
-      <div
-        id="search"
-        class="page"
-        aria-label="Kết quả tìm kiếm mẫu"
-        role="region"
-      >
-        <div class="results">
-          <div>
-            <h2>Kết quả hàng đầu</h2>
-            <a class="top-result round" href="/artists/Nirvana.html">
-              <div class="cover">
-                <img
-                  class="real-cover"
-                  src="/assets/images/Nirvana%20Band%20cover.jpg"
-                  alt="Ban nhạc Nirvana"
-                />
+        <div
+          id="search"
+          class="page"
+          aria-label="Kết quả tìm kiếm mẫu"
+          role="region"
+        >
+          <div class="results">
+            <div>
+              <h2>Kết quả hàng đầu</h2>
+              <a class="top-result round" href="/artists/Nirvana.html">
+                <div class="cover">
+                  <img
+                    class="real-cover"
+                    src="/assets/images/Nirvana%20Band%20cover.jpg"
+                    alt="Ban nhạc Nirvana"
+                  />
+                </div>
+                <h2>Nirvana</h2>
+                Ban nhạc
+              </a>
+            </div>
+            <div>
+              <h2>Bài hát</h2>
+              <div class="song">
+                <a class="song-info" href="/player-expanded.html">
+                  <div class="cover">
+                    <img
+                      class="real-cover"
+                      src="/assets/images/NirvanaNevermindalbumcover.jpg"
+                      alt="Bìa album Nevermind"
+                    />
+                  </div>
+                  <span><strong>Lithium</strong><small>Nirvana</small></span>
+                  <small>4:17</small>
+                </a>
               </div>
-              <h2>Nirvana</h2>
-              Ban nhạc
-            </a>
+              <div class="song">
+                <a class="song-info" href="/player-expanded.html">
+                  <div class="cover">
+                    <img src="/assets/svgs/cover.png" />
+                  </div>
+                  <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
+                  <small>3:13</small>
+                </a>
+                <span aria-hidden="true">♡</span>
+              </div>
+              <div class="song">
+                <a class="song-info" href="/player-expanded.html">
+                  <div class="cover">
+                    <img src="/assets/svgs/cover.png" />
+                  </div>
+                  <span><strong>Thói hư</strong><small>RHYDER</small></span>
+                  <small>3:08</small>
+                </a>
+                <span aria-hidden="true" class="active">♥</span>
+              </div>
+              <div class="song">
+                <a class="song-info" href="/player-expanded.html">
+                  <div class="cover">
+                    <img src="/assets/svgs/cover.png" />
+                  </div>
+                  <span><strong>Sao băng</strong><small>RHYDER</small></span>
+                  <small>3:02</small>
+                </a>
+                <span aria-hidden="true">♡</span>
+              </div>
+            </div>
           </div>
-          <div>
-            <h2>Bài hát</h2>
-            <div class="song">
-              <a class="song-info" href="/player.html">
+          <h2>Nevermind</h2>
+          <div class="albums">
+            <article>
+              <a href="/player-expanded.html">
                 <div class="cover">
                   <img
                     class="real-cover"
@@ -100,66 +147,19 @@
                     alt="Bìa album Nevermind"
                   />
                 </div>
-                <span><strong>Lithium</strong><small>Nirvana</small></span>
-                <small>4:17</small>
+                <h3>Lithium</h3>
               </a>
-            </div>
-            <div class="song">
-              <a class="song-info" href="/player.html">
-                <div class="cover">
-                  <img src="/assets/svgs/cover.png" />
-                </div>
-                <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
-                <small>3:13</small>
-              </a>
-              <span aria-hidden="true">♡</span>
-            </div>
-            <div class="song">
-              <a class="song-info" href="/player.html">
-                <div class="cover">
-                  <img src="/assets/svgs/cover.png" />
-                </div>
-                <span><strong>Thói hư</strong><small>RHYDER</small></span>
-                <small>3:08</small>
-              </a>
-              <span aria-hidden="true" class="active">♥</span>
-            </div>
-            <div class="song">
-              <a class="song-info" href="/player.html">
-                <div class="cover">
-                  <img src="/assets/svgs/cover.png" />
-                </div>
-                <span><strong>Sao băng</strong><small>RHYDER</small></span>
-                <small>3:02</small>
-              </a>
-              <span aria-hidden="true">♡</span>
-            </div>
+              <p><a href="/artists/Nirvana.html">Nirvana</a></p>
+            </article>
           </div>
         </div>
-        <h2>Nevermind</h2>
-        <div class="albums">
-          <article>
-            <a href="/player.html">
-              <div class="cover">
-                <img
-                  class="real-cover"
-                  src="/assets/images/NirvanaNevermindalbumcover.jpg"
-                  alt="Bìa album Nevermind"
-                />
-              </div>
-              <h3>Lithium</h3>
-            </a>
-            <p><a href="/artists/Nirvana.html">Nirvana</a></p>
-          </article>
-        </div>
-      </div>
       </main>
     </div>
 
     <div class="player">
       <span class="timeline"></span>
       <div class="track">
-        <a href="/player.html">
+        <a href="/player-expanded.html">
           <div class="cover">
             <img
               src="/assets/images/NirvanaNevermindalbumcover.jpg"
@@ -185,8 +185,9 @@
         <img src="/assets/svgs/volume.svg" alt="Âm lượng" />
         <img class="repeat" src="/assets/svgs/repeat.svg" alt="Lặp lại" />
         <img src="/assets/svgs/shuffle.png" alt="Trộn bài" />
-        <a class="expand" href="/player.html" aria-label="Mở rộng"
-          ><img src="/assets/svgs/expand.svg" alt="" /></a>
+        <a class="expand" href="/player-expanded.html" aria-label="Mở rộng"
+          ><img src="/assets/svgs/expand.svg" alt=""
+        /></a>
       </div>
     </div>
   </body>
