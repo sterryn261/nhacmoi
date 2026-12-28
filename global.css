@@ -2,12 +2,12 @@
 :root {
   /* Biến màu sắc với biến font chữ */
   --font-sans: Arial, Helvetica, sans-serif;
-  --font-primary: 22px var(--font-sans);
-  --font-primary-bold: 600 22px var(--font-sans);
-  --font-secondary: 18px var(--font-sans);
-  --font-artist-name: 600 16px var(--font-sans);
-  --font-album-name: 600 96px var(--font-sans);
-  --font-header: 600 24px (var(--font-sans));
+  --font-primary: 18px var(--font-sans);
+  --font-primary-bold: 600 18px var(--font-sans);
+  --font-secondary: 16px var(--font-sans);
+  --font-artist-name: 600 14px var(--font-sans);
+  --font-album-name: 600 64px var(--font-sans);
+  --font-header: 600 18px (var(--font-sans));
 
   --primary: #1e1e1e;
   --primary-hover: #353535;
@@ -84,6 +84,7 @@ html {
     Bỏ margin mặc định làm ơn
 */
 body {
+  position: relative;
   margin: 0;
   min-height: 100dvh;
   text-rendering: optimizeLegibility;
@@ -96,13 +97,17 @@ h2,
 h3,
 h4,
 h5,
-h6 {
+h6,
+div,
+span {
   margin: 0;
+  color: var(--secondary);
   text-wrap: balance;
 }
 
 p {
   margin: 0;
+  color: var(--secondary);
   max-width: 65ch;
 }
 
@@ -123,6 +128,8 @@ button,
 }
 
 a {
+  margin: 0;
+  padding: 0;
   color: var(--secondary);
   text-underline-offset: 0.2em;
   text-decoration: none;

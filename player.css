@@ -1,0 +1,85 @@
+.player {
+  position: fixed;
+  z-index: 9998;
+  bottom: 0;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  width: 100vw;
+  height: 5em;
+  padding: 1em 1.2em;
+  padding-top: 1.2em;
+  background: var(--primary);
+}
+
+/* Timeline */
+.player .timeline {
+  position: absolute;
+  background: var(--accent);
+  width: 100vw;
+  height: 5px;
+
+  top: 0;
+  left: 0;
+}
+.player img {
+  width: 1.5em;
+  height: 1.6em;
+}
+
+/* Phát nhạc bên trái */
+.player .controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1em;
+}
+
+/* Tên bài ở giữa */
+.player .track {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1em;
+}
+.player .track img {
+  width: 3em;
+  height: 3em;
+
+  border-radius: 10px;
+}
+/* Options bên phải */
+.player .options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1em;
+}
+/* Text */
+.player .song-name {
+  font: var(--font-primary-bold);
+}
+
+.player .artist {
+  font: var(--font-secondary);
+}
+
+/* Biến đổi icon */
+.player .prev {
+  transform: rotate(180deg);
+}
+.player .prev,
+.player .next {
+  width: 1.5em;
+  height: 1.5em;
+}
+.player .expand img {
+  transform: rotate(270deg);
+  width: 1em;
+  height: 2em;
+}
+.player .repeat {
+  height: 2em;
+}
