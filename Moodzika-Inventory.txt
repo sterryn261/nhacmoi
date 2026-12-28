@@ -1,0 +1,198 @@
+﻿MOODZIKA
+DANH SÁCH MÀN HÌNH, THÀNH PHẦN VÀ THAO TÁC NGƯỜI DÙNG
+======================================================================
+
+Phạm vi gồm 24 tệp HTML, gộp thành 21 màn hình và tab theo chức năng.
+Chưa đối chiếu với Figma vì chưa có liên kết đến tệp thiết kế.
+
+Mỗi dòng ghi tên component bằng tiếng Anh và thao tác bằng tiếng Việt.
+[Dự kiến] đánh dấu chức năng chưa hoạt động trong bản mẫu HTML.
+Dữ liệu bài hát, lịch sử nghe và gợi ý đều là dữ liệu mẫu.
+
+I. SHARED COMPONENTS
+======================================================================
+
+01. Header
+    - Menu Toggle — Hiện hoặc ẩn Sidebar.
+    - Logo — Nhấn biểu tượng Moodzika để trở về Home.
+    - Search Bar — Nhập từ khóa tại Home và nhấn Enter để mở Search Results.
+      Trên các trang khác, nhấn thanh tìm kiếm để mở kết quả mẫu.
+    - User Avatar — Xem ảnh đại diện của tài khoản.
+
+02. Sidebar
+    - Navigation Menu — Chuyển giữa Home, Discover và Library.
+    - Playlist Shortcut — Nhấn dấu cộng để mở Your Playlists.
+    - Liked Songs Shortcut — Mở danh sách bài hát đã thích.
+    - Playlist List — Chọn một danh sách phát cá nhân để xem các bài hát.
+
+03. Player Bar
+    - Track Info — Xem bìa, tên bài và nghệ sĩ. Nhấn để mở Now Playing.
+    - Time Display — Xem thời gian đã phát và tổng thời lượng bài hát.
+    - Expand Button — Mở trình phát đầy đủ và xem hàng chờ.
+    - Collapse Button — Thu nhỏ trình phát và trở về Home.
+    - Previous Button — [Dự kiến] Chuyển về bài trước.
+    - Play/Pause Button — [Dự kiến] Phát, tạm dừng hoặc tiếp tục nghe.
+      Trong bản mẫu, nhấn Play sẽ mở Now Playing.
+    - Next Button — [Dự kiến] Chuyển sang bài tiếp theo.
+    - Progress Bar — [Dự kiến] Kéo để tua đến vị trí muốn nghe.
+    - Volume Slider — [Dự kiến] Kéo để tăng hoặc giảm âm lượng.
+    - Mute Button — [Dự kiến] Tắt hoặc bật lại âm thanh.
+    - Repeat Button — [Dự kiến] Bật hoặc tắt chế độ phát lặp.
+    - Shuffle Button — [Dự kiến] Bật hoặc tắt chế độ phát ngẫu nhiên.
+    - Favorite Button — [Dự kiến] Thích hoặc bỏ thích bài đang phát.
+      Đây là thao tác trong yêu cầu, chưa thấy nút này trên Player Bar.
+
+04. Section Header
+    - Section Title — Xem tên nhóm nội dung.
+    - View All Button — Nhấn tiêu đề hoặc mũi tên để mở toàn bộ danh sách.
+
+05. Music Cards
+    - Track Card — Xem bìa, tên bài và chọn bài để mở Now Playing.
+    - Album Card — Nhấn bìa hoặc tên album để mở Album Details.
+    - Playlist Card — Chọn danh sách phát để mở Playlist Details.
+    - Artist Card — Xem ảnh, tên và loại nghệ sĩ. Nhấn để mở Artist Profile.
+    - Artist Link — Nhấn tên nghệ sĩ bên dưới thẻ để xem hồ sơ.
+
+06. Track List
+    - Track Row — Xem tên bài, nghệ sĩ và thời lượng. Chọn bài để mở
+      Now Playing trên các trang có liên kết đến trình phát.
+    - Active Track Indicator — Nhận biết bài đang được đánh dấu.
+    - Favorite Button — [Dự kiến] Nhấn trái tim để thêm bài vào Liked Songs
+      hoặc nhấn lại để bỏ thích.
+
+07. Collection Controls
+    - Play Button — Mở Now Playing từ album hoặc danh sách phát.
+    - Queue Button — Nhấn dấu ba chấm để mở trình phát và xem hàng chờ.
+    - Shuffle Button — [Dự kiến] Phát các bài theo thứ tự ngẫu nhiên.
+    - Favorite Button — [Dự kiến] Lưu hoặc bỏ lưu bộ sưu tập.
+    - Download Button — [Dự kiến] Tải bộ sưu tập về thiết bị.
+
+II. SCREENS & USER ACTIONS
+======================================================================
+
+Các mục dưới đây liệt kê component riêng của từng màn hình. Header,
+Sidebar và Player Bar được mô tả chung ở phần I.
+
+01. Home  |  index.html
+    - Recently Played — Xem các bài hát và album vừa nghe.
+    - Recommended for You — Xem các album được đề xuất cho mình.
+    - Music by Mood — Xem gợi ý nghe nhạc theo tâm trạng.
+    - Section Header — Mở danh sách đầy đủ của từng nhóm trên.
+    - Track Card / Album Card — Mở bài hát hoặc xem chi tiết album.
+    - Artist Link — Mở hồ sơ nghệ sĩ.
+    - Search Bar — Nhập từ khóa và gửi yêu cầu tìm kiếm.
+    Ghi chú: Các nhóm nhạc và Player Bar đang bị ẩn trong HTML của Home.
+
+02. Recently Played  |  recent.html
+    - Track Card — Xem lại bài đã nghe và chọn bài để mở trình phát.
+    - Album Card — Mở lại album trong lịch sử nghe.
+    - Artist Link — Xem hồ sơ nghệ sĩ của bài hát hoặc album.
+
+03. Recommended for You  |  suggestions.html
+    - Album Grid — Duyệt toàn bộ album được đề xuất.
+    - Album Card — Chọn một gợi ý để xem các bài trong album.
+    - Artist Link — Khám phá thêm tác phẩm của nghệ sĩ.
+
+04. Discover  |  discover.html
+    - New Releases — Xem các bản phát hành mới.
+    - Trending — Xem nhạc đang thịnh hành.
+    - Music by Mood — Khám phá nhạc theo tâm trạng.
+    - Section Header — Mở trang riêng của từng nhóm nhạc.
+    - Album Card / Artist Link — Mở album hoặc hồ sơ nghệ sĩ.
+
+05. New Releases  |  new.html
+    - Album Grid — Duyệt các bản phát hành mới.
+    - Album Card / Artist Link — Xem danh sách bài hoặc hồ sơ nghệ sĩ.
+
+06. Trending  |  trending.html
+    - Album Grid — Xem các album đang thịnh hành.
+    - Album Card / Artist Link — Mở album hoặc tìm hiểu nghệ sĩ.
+
+07. Music by Mood  |  mood.html
+    - Album Grid — Duyệt các gợi ý theo tâm trạng.
+    - Album Card / Artist Link — Chọn album phù hợp hoặc xem nghệ sĩ.
+
+08. Search Results  |  search.html
+    - Top Result — Xem kết quả nổi bật và nhấn để mở Artist Profile.
+    - Song List — Xem tên bài, nghệ sĩ, thời lượng và chọn bài để nghe.
+    - Favorite Button — [Dự kiến] Thích hoặc bỏ thích bài trong kết quả.
+    - Album Section — Xem album liên quan và chọn bài trong album.
+    - Artist Link — Mở hồ sơ nghệ sĩ từ kết quả tìm kiếm.
+    Ghi chú: Kết quả mẫu chưa thay đổi theo từ khóa.
+
+09. Library  |  library.html
+    - Your Playlists — Xem và mở các danh sách phát cá nhân.
+    - Followed Artists — Xem các nghệ sĩ đã theo dõi và mở hồ sơ.
+    - Saved Albums — Xem và mở các album đã lưu.
+    - Section Header — Mở danh sách đầy đủ của từng nhóm trong thư viện.
+
+10. Your Playlists  |  playlists.html
+    - Playlist Grid — Duyệt toàn bộ danh sách phát cá nhân.
+    - Playlist Card — Xem bìa, tên và mở danh sách bài hát.
+
+11. Liked Songs  |  playlists/list-0.html
+    - Playlist Header — Xem thông tin danh sách bài hát đã thích.
+    - Track List — Duyệt các bài đã thích và chọn bài để mở trình phát.
+    - Collection Controls — Mở trình phát hoặc xem hàng chờ.
+    - Favorite Button — [Dự kiến] Bỏ thích để loại bài khỏi danh sách.
+
+12. Playlist Details  |  playlist.html, playlists/list-1.html,
+                         playlists/list-2.html
+    - Playlist Header — Xem ảnh bìa và tên danh sách đang mở.
+    - Track List — Xem thứ tự, tên bài, nghệ sĩ, album và thời lượng.
+    - Track Row — Chọn một bài cụ thể để mở Now Playing.
+    - Collection Controls — Mở trình phát hoặc xem hàng chờ.
+    - Shuffle Button — [Dự kiến] Phát ngẫu nhiên các bài trong danh sách.
+
+13. Saved Albums  |  saved.html
+    - Album Grid — Duyệt toàn bộ album đã lưu trong thư viện.
+    - Album Card — Chọn album để xem danh sách bài hát.
+    - Artist Link — Mở hồ sơ nghệ sĩ của album.
+
+14. Album Details  |  album.html
+    - Album Header — Xem bìa, tên album, nghệ sĩ và năm phát hành.
+    - Track List — Xem các bài theo thứ tự và thời lượng từng bài.
+    - Track Row — Chọn một bài để mở Now Playing.
+    - Collection Controls — Mở trình phát hoặc xem hàng chờ.
+    - Favorite Button — [Dự kiến] Thêm album vào Saved Albums hoặc bỏ lưu.
+    - Download Button — [Dự kiến] Tải album về thiết bị.
+    - Shuffle Button — [Dự kiến] Phát ngẫu nhiên các bài trong album.
+
+15. Followed Artists  |  artists.html
+    - Artist Grid — Xem tất cả nghệ sĩ và ban nhạc đã theo dõi.
+    - Artist Card — Xem ảnh, tên, loại nghệ sĩ và mở Artist Profile.
+
+16. Artist Profile  |  artists/Nirvana.html, artists/DaftPunk.html
+    - Artist Header — Xem ảnh, tên và số người nghe hằng tháng.
+    - Song List — Duyệt bài hát của nghệ sĩ và chọn bài để mở trình phát.
+    - Artist Tabs — Chuyển giữa Overview, Albums, Singles & EPs,
+      Compilations và Collaborations trên hồ sơ Daft Punk.
+
+17. Artist Albums  |  artists/DaftPunk/albums.html
+    - Album Grid — Xem các album của nghệ sĩ.
+    - Album Card — Chọn album để xem danh sách bài.
+    - Artist Tabs — Quay lại hồ sơ hoặc chuyển sang nhóm tác phẩm khác.
+
+18. Singles & EPs  |  artists/DaftPunk/singles.html
+    - Release Grid — Duyệt các đĩa đơn và EP của nghệ sĩ.
+    - Release Card — Xem bìa, tên đĩa, năm và loại phát hành.
+    - Artist Tabs — Chuyển sang album, tuyển tập hoặc sản phẩm hợp tác.
+
+19. Compilations  |  artists/DaftPunk/collections.html
+    - Album Grid — Xem các tuyển tập của nghệ sĩ.
+    - Album Card — Mở một tuyển tập để xem các bài hát.
+    - Artist Tabs — Quay lại hồ sơ hoặc chuyển nhóm tác phẩm.
+
+20. Collaborations  |  artists/DaftPunk/collaborations.html
+    - Album Grid — Xem các sản phẩm nghệ sĩ tham gia hợp tác.
+    - Album Card / Artist Link — Mở sản phẩm hoặc hồ sơ nghệ sĩ liên quan.
+    - Artist Tabs — Quay lại hồ sơ hoặc chuyển nhóm tác phẩm.
+
+21. Now Playing  |  player.html
+    - Now Playing Header — Xem ảnh bìa, tên bài, nghệ sĩ và album hiện tại.
+    - Artist Link — Nhấn tên nghệ sĩ để mở Artist Profile.
+    - Play Queue — Xem thứ tự, tên bài và thời lượng các bài trong hàng chờ.
+    - Player Bar — Xem tiến độ phát và thời lượng bài hiện tại.
+    - Playback Controls — [Dự kiến] Tạm dừng, tiếp tục nghe, chuyển bài,
+      tua, chỉnh âm lượng, phát lặp hoặc phát ngẫu nhiên.
+    - Collapse Button — Thu nhỏ trình phát để trở về Home.

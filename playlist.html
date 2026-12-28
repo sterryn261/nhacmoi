@@ -11,202 +11,212 @@
     <link rel="stylesheet" href="/content.css" />
   </head>
   <body>
-<header>
+    <header>
       <div class="left-side">
         <img src="/assets/svgs/menu.svg" alt="Hiện / Ẩn thanh bên" />
         <a href="/index.html">Moodzika</a>
       </div>
       <form action="/search.html">
-        <input type="submit" value="" />
-        <input id="search" type="text" placeholder="Bạn muốn nghe gì?" />
+        <input type="submit" value="" aria-label="Tìm kiếm" />
+        <input id="search-input" type="text" placeholder="Bạn muốn nghe gì?" />
       </form>
       <div class="avatar" title="sai đẹp chiêu"></div>
     </header>
     <div class="content">
       <div class="sidebar">
-        <a href="/index.html"><img src="/assets/svgs/home.svg" />Trang chủ</a>
-        <a href="/discover.html"
-          ><img src="/assets/svgs/explore.svg" />Khám phá</a
-        >
-        <a href="/library.html"
-          ><img src="/assets/svgs/library.svg" />Thư viện</a
-        >
+        <a href="/index.html">
+          <img src="/assets/svgs/home.svg" alt="" />Trang chủ
+        </a>
+        <a href="/discover.html">
+          <img src="/assets/svgs/explore.svg" alt="" />Khám phá
+        </a>
+        <a href="/library.html">
+          <img src="/assets/svgs/library.svg" alt="" />Thư viện
+        </a>
         <span class="divider"> </span>
-        <a class="playlists-title" href="/playlists.html"
-          >Danh sách phát <img src="/assets/svgs/add.svg"
-        /></a>
+        <a class="playlists-title" href="/playlists.html">
+          Danh sách phát <img src="/assets/svgs/add.svg" alt="" />
+        </a>
         <div class="playlists">
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana Band cover.jpg"
+              src="/assets/images/Nirvana%20Band%20cover.jpg"
               width="200"
               height="200"
+              alt=""
             />
             <a href="/playlists/list-0.html">Bài hát đã thích</a>
           </div>
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana Band cover.jpg"
+              src="/assets/images/Nirvana%20Band%20cover.jpg"
               width="200"
               height="200"
+              alt=""
             />
             <a href="/playlists/list-1.html">nhạc đen</a>
           </div>
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana Band cover.jpg"
+              src="/assets/images/Nirvana%20Band%20cover.jpg"
               width="200"
               height="200"
+              alt=""
             />
             <a href="/playlists/list-2.html">nhạc vàng</a>
           </div>
         </div>
       </div>
       <main>
-
-      <div id="playlist" class="page detail">
-        <div class="hero">
-          <div class="cover"><img src="/assets/svgs/cover.png" /></div>
-          <div>
-            Playlist
-            <h1>nhạc đỏ</h1>
-            <small
-              ><a href="/artists/DaftPunk.html">sai đẹp chiêu</a> · 10 bài hát ·
-              33:10</small
+        <div id="playlist" class="page detail">
+          <div class="hero">
+            <div class="cover"><img src="/assets/svgs/cover.png" /></div>
+            <div>
+              Playlist
+              <h1>nhạc đỏ</h1>
+              <small
+                ><a href="/artists/DaftPunk.html">sai đẹp chiêu</a> · 10 bài hát
+                · 33:10</small
+              >
+            </div>
+          </div>
+          <div class="actions">
+            <a href="/player-expanded.html" aria-label="Mở trình phát"
+              ><img src="/assets/svgs/play.svg" alt=""
+            /></a>
+            <img src="/assets/svgs/shuffle.png" alt="Ngẫu nhiên" />
+            <span aria-hidden="true">♡</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
             >
+              <path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6" />
+            </svg>
+            <a href="/player-expanded.html" aria-label="Danh sách chờ">•••</a>
+          </div>
+          <div class="table-head">#　 Tiêu đề 　　 Album<span>◷</span></div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              1.
+              <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
+              <small>Tên album</small><small>3:13</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              2.
+              <span><strong>Thói hư</strong><small>RHYDER</small></span>
+              <small>Tên album</small><small>3:08</small>
+            </a>
+            <span aria-hidden="true" class="active">♥</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              3.
+              <span><strong>Sao băng</strong><small>RHYDER</small></span>
+              <small>Tên album</small><small>3:02</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              4.
+              <span><strong>Không vấn đề</strong><small>RHYDER</small></span>
+              <small>Tên album</small><small>3:02</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              5.
+              <span><strong>Tên nhạc 6</strong><small>Tên tác giả</small></span>
+              <small>Tên album</small><small>3:40</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              6.
+              <span><strong>Tên nhạc 7</strong><small>Tên tác giả</small></span>
+              <small>Tên album</small><small>3:35</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              7.
+              <span><strong>Tên nhạc 8</strong><small>Tên tác giả</small></span>
+              <small>Tên album</small><small>3:30</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              8.
+              <span><strong>Tên nhạc 9</strong><small>Tên tác giả</small></span>
+              <small>Tên album</small><small>3:25</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              9.
+              <span
+                ><strong>Tên nhạc 10</strong><small>Tên tác giả</small></span
+              >
+              <small>Tên album</small><small>3:20</small>
+            </a>
+            <span aria-hidden="true">♡</span>
+          </div>
+          <div class="song">
+            <a class="song-info" href="/player-expanded.html">
+              10.
+              <span
+                ><strong>Tên nhạc 11</strong><small>Tên tác giả</small></span
+              >
+              <small>Tên album</small><small>3:15</small>
+            </a>
+            <span aria-hidden="true">♡</span>
           </div>
         </div>
-        <div class="actions">
-          <a href="/player.html" aria-label="Mở trình phát"
-            ><img src="/assets/svgs/play.svg" alt=""
-          /></a>
-          <img src="/assets/svgs/shuffle.png" alt="Ngẫu nhiên" />
-          <span aria-hidden="true">♡</span>
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.3"
-          >
-            <path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6" />
-          </svg>
-          <a href="/player.html" aria-label="Danh sách chờ">•••</a>
-        </div>
-        <div class="table-head">#　 Tiêu đề 　　 Album<span>◷</span></div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            1.
-            <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
-            <small>Tên album</small><small>3:13</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            2.
-            <span><strong>Thói hư</strong><small>RHYDER</small></span>
-            <small>Tên album</small><small>3:08</small>
-          </a>
-          <span aria-hidden="true" class="active">♥</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            3.
-            <span><strong>Sao băng</strong><small>RHYDER</small></span>
-            <small>Tên album</small><small>3:02</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            4.
-            <span><strong>Không vấn đề</strong><small>RHYDER</small></span>
-            <small>Tên album</small><small>3:02</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            5.
-            <span><strong>Tên nhạc 6</strong><small>Tên tác giả</small></span>
-            <small>Tên album</small><small>3:40</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            6.
-            <span><strong>Tên nhạc 7</strong><small>Tên tác giả</small></span>
-            <small>Tên album</small><small>3:35</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            7.
-            <span><strong>Tên nhạc 8</strong><small>Tên tác giả</small></span>
-            <small>Tên album</small><small>3:30</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            8.
-            <span><strong>Tên nhạc 9</strong><small>Tên tác giả</small></span>
-            <small>Tên album</small><small>3:25</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            9.
-            <span><strong>Tên nhạc 10</strong><small>Tên tác giả</small></span>
-            <small>Tên album</small><small>3:20</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-        <div class="song">
-          <a class="song-info" href="/player.html">
-            10.
-            <span><strong>Tên nhạc 11</strong><small>Tên tác giả</small></span>
-            <small>Tên album</small><small>3:15</small>
-          </a>
-          <span aria-hidden="true">♡</span>
-        </div>
-      </div>
-    </main>
+      </main>
+    </div>
+
     <div class="player">
       <span class="timeline"></span>
+      <div class="track">
+        <a href="/player-expanded.html">
+          <div class="cover">
+            <img
+              src="/assets/images/NirvanaNevermindalbumcover.jpg"
+              alt="Nevermind"
+              width="30"
+              height="30"
+            />
+          </div>
+        </a>
+        <div>
+          <a href="/album.html" class="song-name">Lithium</a> <br />
+          <a href="/artists/Nirvana.html" class="artist">Nirvana</a>
+        </div>
+      </div>
       <div class="controls">
         <img class="prev" src="/assets/svgs/prev.svg" alt="Bài trước" />
         <img src="/assets/svgs/play.svg" alt="Phát" />
         <img class="next" src="/assets/svgs/next.svg" alt="Bài sau" />
         <span id="clock">01:43 / 04:17</span>
       </div>
-      <div class="track">
-        <a href="/player.html">
-          <div class="cover">
-            <img
-              src="/assets/images/NirvanaNevermindalbumcover.jpg"
-              alt="Nevermind"
-              width="30px"
-              height="30px"
-            />
-          </div>
-        </a>
-        <div>
-          <a href="album.html" class="song-name">Lithium</a> <br />
-          <a href="artists/Nirvana.html" class="artist">Nirvana</a>
-        </div>
-      </div>
       <div class="options">
         <span class="volume"></span>
         <img src="/assets/svgs/volume.svg" alt="Âm lượng" />
         <img class="repeat" src="/assets/svgs/repeat.svg" alt="Lặp lại" />
         <img src="/assets/svgs/shuffle.png" alt="Trộn bài" />
-        <a class="expand" href="/player.html" aria-label="Mở rộng"
-          ><img src="/assets/svgs/expand.svg"
+        <a class="expand" href="/player-expanded.html" aria-label="Mở rộng"
+          ><img src="/assets/svgs/expand.svg" alt=""
         /></a>
       </div>
     </div>

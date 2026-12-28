@@ -13,18 +13,24 @@
 
   margin-bottom: 0.5em;
 }
-.page .albums {
-  display: flex;
-  flex-direction: row;
+.page .albums,
+.page .artist {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10em, 1fr));
   gap: 2em;
 
   overflow-y: scroll;
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
+.page .cover {
+  height: 10em;
+  width: 10em;
+}
+.page .artist .cover {
+  border-radius: 1000px;
+}
 
 .page .albums .cover {
   border-radius: 10px;
-  height: 10em;
-  width: 10em;
 }

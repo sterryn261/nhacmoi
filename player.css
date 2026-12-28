@@ -29,15 +29,7 @@
   height: 1.6em;
 }
 
-/* Phát nhạc bên trái */
-.player .controls {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 1em;
-}
-
-/* Tên bài ở giữa */
+/* Tên bài bên trái */
 .player .track {
   display: flex;
   flex-direction: row;
@@ -49,6 +41,19 @@
   height: 3em;
 
   border-radius: 10px;
+}
+/* Phát nhạc ở giữa */
+.player .controls {
+  position: relative;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1em;
+}
+.player .controls span {
+  position: absolute;
+  right: -8em;
 }
 /* Options bên phải */
 .player .options {
@@ -75,10 +80,20 @@
   width: 1.5em;
   height: 1.5em;
 }
-.player .expand img {
-  transform: rotate(270deg);
+.player .play {
+  width: 2em;
+  height: 2.5em;
+}
+.player .expand img,
+.player .collapse img {
   width: 1em;
   height: 2em;
+}
+.player .expand img {
+  transform: rotate(270deg);
+}
+.player .collapse img {
+  transform: rotate(90deg);
 }
 .player .repeat {
   height: 2em;
