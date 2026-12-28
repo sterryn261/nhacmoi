@@ -1,19 +1,19 @@
-﻿@font-face {
+@font-face {
   font-family: Inter;
   font-weight: 400;
-  src: url("../assets/playlist/inter-400.ttf");
+  src: url("../assets/player-expanded/inter-400.ttf");
 }
 
 @font-face {
   font-family: Inter;
   font-weight: 600;
-  src: url("../assets/playlist/inter-600.ttf");
+  src: url("../assets/player-expanded/inter-600.ttf");
 }
 
 @font-face {
   font-family: Inter;
   font-weight: 700;
-  src: url("../assets/playlist/inter-700.ttf");
+  src: url("../assets/player-expanded/inter-700.ttf");
 }
 
 /* Chi tiết playlist */
@@ -58,7 +58,6 @@ main {
 
 .page.detail {
   --gutter: clamp(16px, 2vw, 38px);
-  --columns: 33px 58px minmax(0, 1fr) minmax(0, 1fr) 38px 24px;
 
   padding-bottom: 24px;
 }
@@ -130,6 +129,11 @@ main {
   width: 83px;
 }
 
+/* Danh sách bài hát trong playlist */
+.page.detail {
+  --columns: 33px 58px minmax(0, 1fr) minmax(0, 1fr) 38px 24px;
+}
+
 .song,
 .table-head {
   display: grid;
@@ -145,6 +149,8 @@ main {
 }
 
 .table-head {
+  position: relative;
+
   height: 65px;
 }
 
@@ -168,8 +174,18 @@ main {
 
 .table-head + .song {
   margin-top: 4px;
+}
 
-  box-shadow: 0 -4px #ffffff24;
+.table-head::after {
+  position: absolute;
+  bottom: 0;
+  left: calc(-1 * var(--gutter));
+
+  background: url("../assets/album/divider.svg") center / 100% 100% no-repeat;
+
+  content: "";
+  width: calc(100vw - var(--rail));
+  height: 1px;
 }
 
 .song + .song {
@@ -225,7 +241,7 @@ main {
 .song input {
   margin: 0;
 
-  background: url("../assets/playlist/heart.svg") center / contain no-repeat;
+  background: url("../assets/album/heart.svg") center / contain no-repeat;
 
   appearance: none;
   cursor: pointer;
@@ -234,17 +250,20 @@ main {
 }
 
 .song input:checked {
-  background-image: url("../assets/playlist/liked.svg");
+  background-image: url("../assets/album/liked.svg");
 }
 
 @media (max-width: 1050px) {
+  .player #clock {
+    display: none;
+  }
+
   .page.detail {
     --columns: 28px 48px minmax(0, 1fr) 44px 24px;
   }
 
   .table-head span:nth-child(3),
-  .song-info > small:first-of-type,
-  .player #clock {
+  .song-info > small:first-of-type {
     display: none;
   }
 
