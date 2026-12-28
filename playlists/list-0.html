@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="/sidebar.css" />
     <link rel="stylesheet" href="/player.css" />
     <link rel="stylesheet" href="/content.css" />
+    <link rel="stylesheet" href="playlist.css" />
   </head>
   <body>
     <header>
@@ -86,30 +87,23 @@
             </div>
           </div>
           <div class="actions">
-            <a href="/player-expanded.html" aria-label="Mở trình phát"
-              ><img src="/assets/svgs/play.svg" alt=""
-            /></a>
-            <img src="/assets/svgs/shuffle.png" alt="Ngẫu nhiên" />
-            <span aria-hidden="true">♡</span>
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.3"
-            >
-              <path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6" />
-            </svg>
-            <a href="/player-expanded.html" aria-label="Danh sách chờ">•••</a>
+            <a href="/player-expanded.html" aria-label="Phát"><img src="/assets/playlist/play.svg" alt="" /></a>
+            <img src="/assets/playlist/mix.png" alt="Ngẫu nhiên" />
+            <img src="/assets/playlist/download.svg" alt="Tải xuống" />
+            <a href="/player-expanded.html" aria-label="Danh sách chờ"><img src="/assets/playlist/more.svg" alt="" /></a>
           </div>
-          <div class="table-head">#　 Tiêu đề 　　 Album<span>◷</span></div>
+          <div class="table-head">
+            <span>#</span><span>Tiêu đề</span><span>Album</span>
+            <img src="/assets/playlist/clock.svg" alt="Thời lượng" />
+          </div>
           <div class="song">
             <a class="song-info" href="/player-expanded.html">
-              1.
+              <span class="number">1.</span>
+              <img src="/assets/playlist/second.png" alt="" />
               <span><strong>Thói hư</strong><small>RHYDER</small></span>
               <small>Tên album</small><small>3:08</small>
             </a>
-            <span aria-hidden="true" class="active">♥</span>
+            <input type="checkbox" aria-label="Yêu thích bài 1" checked />
           </div>
         </div>
       </main>

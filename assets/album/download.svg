@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="55" height="55" viewBox="0 0 55 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="download">
+<mask id="mask0_0_181" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="55" height="55">
+<rect id="Bounding box" width="55" height="55" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_181)">
+<path id="download_2" d="M27.5 36.6667L16.0417 25.2084L19.25 21.8854L25.2083 27.8438V9.1667H29.7917V27.8438L35.75 21.8854L38.9583 25.2084L27.5 36.6667ZM13.75 45.8334C12.4896 45.8334 11.4106 45.3846 10.513 44.487C9.61546 43.5894 9.16667 42.5104 9.16667 41.25V34.375H13.75V41.25H41.25V34.375H45.8333V41.25C45.8333 42.5104 45.3846 43.5894 44.487 44.487C43.5894 45.3846 42.5104 45.8334 41.25 45.8334H13.75Z" fill="#A1A1A1"/>
+</g>
+</g>
+</svg>
