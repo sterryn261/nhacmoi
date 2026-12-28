@@ -1,0 +1,31 @@
+.page-detail {
+  position: relative;
+  padding: 0 2em;
+  margin-bottom: 2em;
+}
+
+/* Tiêu đề */
+.page-detail h2 {
+  margin-bottom: 0.5em;
+}
+.page-detail .albums,
+.page-detail .artist {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10em, 1fr));
+  gap: 2em;
+
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.page-detail .cover {
+  height: 10em;
+  width: 10em;
+}
+.page-detail .artist .cover {
+  border-radius: 1000px;
+}
+
+.page-detail .albums .cover {
+  border-radius: 10px;
+}
