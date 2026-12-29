@@ -4,8 +4,8 @@ main {
 
   width: 100vw;
 
-  padding: 5em 0;
-  padding-left: 13em;
+  padding: 5em 2em;
+  padding-left: 15em;
 
   overflow-x: scroll;
 }
