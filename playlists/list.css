@@ -19,11 +19,8 @@
 /* Chi tiết playlist */
 body {
   --rail: clamp(234px, 15.417vw, 296px);
-  --primary: #1e1e1e;
-  --secondary: #fbfbfb;
-  --secondary-active: #a1a1a1;
 
-  background: linear-gradient(#9b9b9b 0.962%, #353535 90.385%);
+  background: linear-gradient(#9b9b9b 0.962%, var(--primary-hover) 90.385%);
 
   font-family: Inter, sans-serif;
 }

@@ -52,7 +52,7 @@
 
   border-radius: 8px;
 
-  background: #fbfbfb;
+  background: var(--secondary);
 
   content: "";
   width: 21%;
@@ -85,5 +85,24 @@
 @media (max-width: 680px) {
   .play-toggle.round {
     --button-size: 60px;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  #play-state:not(:checked) ~ * .play-toggle:not(.round) {
+    filter: var(--icon-filter);
+  }
+
+  #play-state:not(:checked) ~ * .play-toggle.round {
+    background: var(--accent);
+  }
+
+  #play-state:not(:checked) ~ * .play-toggle.round::before {
+    width: 32%;
+    height: 46%;
+    background: var(--secondary);
+    mask: url("assets/svgs/play.svg") center / contain no-repeat;
+    content: "";
+    transform: translateX(10%);
   }
 }

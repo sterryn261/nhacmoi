@@ -16,7 +16,7 @@
     <input id="play-state" type="checkbox" aria-label="Phát hoặc tạm dừng" />
     <header>
       <div class="left-side">
-        <input id="menu" type="checkbox" aria-label="Hiện / ẩn thanh bên" />
+        <img src="/assets/svgs/menu.svg" alt="Hiện / Ẩn thanh bên" />
         <a href="/index.html">Moodzika</a>
       </div>
       <form action="/search.html">
@@ -71,16 +71,25 @@
         </div>
       </div>
       <main>
-        <div id="album" class="page detail" aria-label="TRAP" role="region">
+        <div class="album">
           <div class="hero">
-            <div class="cover"><img src="/assets/album/trap.png" alt="Bìa album TRAP" /></div>
+            <div class="cover">
+              <img src="/assets/album/trap.png" alt="Bìa album TRAP" />
+            </div>
             <div>
               Album
               <h1>TRAP</h1>
-              <small
-                ><b>RHYDER</b> · 2025 · 10 bài hát
-                · 33:10</small
-              >
+              <div class="subinfo">
+                <a href="/artists/DaftPunk.html">
+                  <img
+                    class=".icon"
+                    src="/assets/images/1_0H1u5tkCmJuexkBdrl7a1g.webp"
+                    alt=""
+                  />
+                  RHYDER</a
+                >
+                · 2025 · 10 bài hát · 33:10
+              </div>
             </div>
           </div>
           <div class="actions">
@@ -88,97 +97,111 @@
             <label class="shuffle" for="shuffle" title="Phát ngẫu nhiên"></label>
             <input type="checkbox" aria-label="Yêu thích album TRAP" />
             <img src="/assets/album/download.svg" alt="Tải xuống" />
-            <a href="/player-expanded.html" aria-label="Danh sách chờ">
-              <img src="/assets/album/more.svg" alt="" />
-            </a>
+            <img src="/assets/album/more.svg" alt="" />
           </div>
-          <div class="table-head">
-            <span>#</span><span>Tiêu đề</span>
-            <img src="/assets/album/clock.svg" alt="Thời lượng" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">1.</span>
-              <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
-              <small>3:13</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 1" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">2.</span>
-              <span><strong>Thói hư</strong><small>RHYDER</small></span>
-              <small>3:08</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 2" checked />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">3.</span>
-              <span><strong>Sao băng</strong><small>RHYDER</small></span>
-              <small>3:02</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 3" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">4.</span>
-              <span><strong>Không vấn đề</strong><small>RHYDER</small></span>
-              <small>3:02</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 4" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">5.</span>
-              <span><strong>Tên nhạc 6</strong><small>Tên tác giả</small></span>
-              <small>3:40</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 5" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">6.</span>
-              <span><strong>Tên nhạc 7</strong><small>Tên tác giả</small></span>
-              <small>3:35</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 6" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">7.</span>
-              <span><strong>Tên nhạc 8</strong><small>Tên tác giả</small></span>
-              <small>3:30</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 7" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">8.</span>
-              <span><strong>Tên nhạc 9</strong><small>Tên tác giả</small></span>
-              <small>3:25</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 8" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">9.</span>
-              <span
-                ><strong>Tên nhạc 10</strong><small>Tên tác giả</small></span
-              >
-              <small>3:20</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 9" />
-          </div>
-          <div class="song">
-            <a class="song-info" href="/player-expanded.html">
-              <span class="number">10.</span>
-              <span
-                ><strong>Tên nhạc 11</strong><small>Tên tác giả</small></span
-              >
-              <small>3:15</small>
-            </a>
-            <input type="checkbox" aria-label="Yêu thích bài 10" />
+          <div class="table">
+            <div class="table-head">
+              <div class="left-side"><span>#</span><span>Tiêu đề</span></div>
+              <img src="/assets/album/clock.svg" alt="Thời lượng" />
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">1.</span>
+                  <span class="title">
+                    <strong>Sau cơn suy</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:13</small>
+                <input type="checkbox" aria-label="Yêu thích bài 1" />
+              </div>
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">2.</span>
+                  <span class="title">
+                    <strong>Thói hư</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:08</small>
+                <input type="checkbox" aria-label="Yêu thích bài 2" checked />
+              </div>
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">3.</span>
+                  <span class="title">
+                    <strong>Sao băng</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:08</small>
+                <input type="checkbox" aria-label="Yêu thích bài 3" />
+              </div>
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">4.</span>
+                  <span class="title">
+                    <strong>Không vấn đề</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:08</small>
+                <input type="checkbox" aria-label="Yêu thích bài 4" />
+              </div>
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">5.</span>
+                  <span class="title">
+                    <strong>Không vấn đề</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:08</small>
+                <input type="checkbox" aria-label="Yêu thích bài 5" />
+              </div>
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">6.</span>
+                  <span class="title">
+                    <strong>Không vấn đề</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:08</small>
+                <input type="checkbox" aria-label="Yêu thích bài 6" />
+              </div>
+            </div>
+            <div class="song">
+              <div class="left-side">
+                <a class="song-info" href="/player-expanded.html">
+                  <span class="number">7.</span>
+                  <span class="title">
+                    <strong>Không vấn đề</strong><small>RHYDER</small>
+                  </span>
+                </a>
+              </div>
+              <div class="right-side">
+                <small>3:08</small>
+                <input type="checkbox" aria-label="Yêu thích bài 7" />
+              </div>
+            </div>
           </div>
         </div>
       </main>
