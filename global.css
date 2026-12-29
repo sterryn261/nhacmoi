@@ -32,7 +32,7 @@
   font: var(--font-primary);
 }
 
-/* Dark mode */
+/* Light mode */
 
 @media (prefers-color-scheme: light) {
   :root {
@@ -45,6 +45,26 @@
     --secondary-hover: #353535;
     --secondary-active: #101010;
     --secondary-disabled: #717171;
+
+    /* #1E1E1E = rgb(30, 30, 30), 30 / 255 = 11.7647% */
+    --icon-filter: brightness(0) invert(11.7647%);
+  }
+
+  img[src^="/assets/svgs/"][src$=".svg"],
+  img[src^="/assets/player-expanded/"][src$=".svg"],
+  img[src^="/assets/album/"][src$=".svg"],
+  header #menu,
+  header input[type="submit"],
+  .profile:not(.nirvana) h1::after,
+  .song input[type="checkbox"]:not(:checked),
+  .actions input[type="checkbox"]:not(:checked),
+  .queue .song > span {
+    filter: var(--icon-filter);
+  }
+
+  header form input[type="text"] {
+    background: var(--primary-hover);
+    color: var(--secondary);
   }
 }
 

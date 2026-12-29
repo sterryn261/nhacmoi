@@ -89,12 +89,256 @@
   width: 1em;
   height: 2em;
 }
+.player .expand {
+  display: grid;
+  flex: none;
+  place-items: center;
+
+  width: 2em;
+  height: 2em;
+}
+
 .player .expand img {
   transform: rotate(270deg);
 }
 .player .collapse img {
   transform: rotate(90deg);
 }
-.player .repeat {
-  height: 2em;
+
+/* Điều khiển dùng chung cho hai kiểu trình phát */
+.options {
+  --control-size: 32px;
+  --volume-width: clamp(80px, 10vw, 200px);
+}
+
+.player .options {
+  gap: clamp(8px, 1vw, 18px);
+}
+
+.options input {
+  margin: 0;
+
+  cursor: pointer;
+}
+
+.options .volume {
+  accent-color: var(--accent);
+
+  width: var(--volume-width);
+  min-width: 0;
+  height: 28px;
+}
+
+.mute,
+.shuffle,
+.loop {
+  position: relative;
+
+  display: grid;
+  flex: none;
+  place-items: center;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: transparent;
+  color: var(--secondary);
+
+  appearance: none;
+  width: var(--control-size);
+  height: var(--control-size);
+}
+
+.mute::before,
+.shuffle::before,
+.loop label::before {
+  position: absolute;
+  inset: 0;
+
+  background: currentColor;
+
+  content: "";
+  mask: var(--symbol) center / contain no-repeat;
+}
+
+.mute {
+  --symbol: url("assets/player-expanded/volume.svg");
+}
+
+.mute:checked {
+  color: var(--secondary-active);
+}
+
+.mute:checked::after {
+  position: absolute;
+
+  border: 2px solid var(--primary);
+
+  background: var(--secondary);
+
+  content: "";
+  width: 86%;
+  height: 3px;
+  box-sizing: content-box;
+  transform: rotate(-45deg);
+}
+
+.mute:checked + .volume {
+  accent-color: var(--secondary-active);
+  opacity: 0.55;
+}
+
+/* Hai vị trí phát ngẫu nhiên dùng chung checkbox */
+.shuffle {
+  --symbol: url("assets/player-expanded/shuffle.png");
+
+  cursor: pointer;
+}
+
+.shuffle::before {
+  inset: 5%;
+}
+
+.actions .shuffle {
+  --control-size: 55px;
+  --symbol: url("assets/album/shuffle.png");
+
+  color: #a1a1a1;
+}
+
+.actions .shuffle::before {
+  inset: 0;
+}
+
+body:has(#shuffle:checked) .shuffle {
+  color: var(--accent);
+}
+
+body:has(#shuffle:checked) .shuffle::after {
+  position: absolute;
+  left: 15.5%;
+  top: 44%;
+
+  background: currentColor;
+
+  content: "";
+  mask: url("assets/player-expanded/mix-dot.svg") center / contain no-repeat;
+  width: 13.33%;
+  aspect-ratio: 1;
+}
+
+/* Nhãn đang hiện sẽ chọn chế độ lặp tiếp theo. */
+.loop {
+  height: calc(var(--control-size) * 52 / 45);
+}
+
+.loop input {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+
+.loop label {
+  position: absolute;
+  inset: 0;
+
+  display: none;
+
+  color: var(--accent);
+
+  cursor: pointer;
+}
+
+#loop-off:checked ~ [for="loop-all"] {
+  --symbol: url("assets/player-expanded/loop-off.svg");
+
+  display: block;
+
+  color: var(--secondary);
+}
+
+#loop-all:checked ~ [for="loop-one"] {
+  --symbol: url("assets/player-expanded/repeat.svg");
+
+  display: block;
+}
+
+#loop-one:checked ~ [for="loop-off"] {
+  --symbol: url("assets/player-expanded/loop-one.svg");
+
+  display: block;
+}
+
+.loop [for="loop-off"]::before {
+  top: 13.46%;
+}
+
+.loop [for="loop-off"]::after {
+  position: absolute;
+  right: 0;
+  bottom: -10%;
+
+  font: 700 calc(var(--control-size) * 0.49)/1 var(--font-sans);
+
+  content: "1";
+}
+
+.loop:has(:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.loop:hover,
+.mute:hover,
+.shuffle:hover {
+  background-color: #80808030;
+}
+
+@media (max-width: 1120px) {
+  .player #clock {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .player {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    padding: 6px 12px 2px;
+  }
+
+  .player .track .cover {
+    display: none;
+  }
+
+  .player .track,
+  .player .controls {
+    gap: 12px;
+  }
+
+  .player .options {
+    --volume-width: 140px;
+
+    grid-column: 1 / -1;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .actions .shuffle {
+    --control-size: 40px;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .actions .shuffle,
+  .mute:checked {
+    color: var(--secondary);
+  }
 }

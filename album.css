@@ -51,8 +51,31 @@ h1 {
   gap: 2em;
 }
 
-.actions a img {
-  width: 83px;
+.album input {
+  flex: none;
+
+  margin: 0;
+
+  background: var(--icon) center / contain no-repeat;
+
+  appearance: none;
+  cursor: pointer;
+  width: var(--size);
+  height: var(--size);
+}
+
+.actions input {
+  --icon: url("assets/album/favorite.svg");
+  --size: 55px;
+}
+
+.song input {
+  --icon: url("assets/album/heart.svg");
+  --size: 24px;
+}
+
+.album input:checked {
+  --icon: url("assets/album/liked.svg");
 }
 
 .actions img {
@@ -71,7 +94,7 @@ h1 {
 }
 
 .table-head span {
-  color: var(--primary-active);
+  color: var(--secondary);
 }
 
 .song,
@@ -90,9 +113,7 @@ h1 {
 
   border-radius: 8px;
 
-  margin-left: var(--gutter);
-
-  width: min(1464px, 100% - 2 * var(--gutter));
+  width: 100%;
 }
 
 .song:hover {
@@ -113,6 +134,7 @@ h1 {
   gap: 0.3em;
 }
 .song .right-side {
+  align-items: center;
   display: flex;
   flex-direction: row;
   gap: 1em;
