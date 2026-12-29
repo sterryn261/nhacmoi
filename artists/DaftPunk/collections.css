@@ -12,6 +12,11 @@
 }
 
 @media (max-width: 680px) {
+  #collections article p {
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
   #collections {
     --list-spacing: 12px;
   }

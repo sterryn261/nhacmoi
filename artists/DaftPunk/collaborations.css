@@ -13,6 +13,11 @@
 }
 
 @media (max-width: 680px) {
+  #collaborations article p {
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
   #collaborations {
     --list-spacing: 10px;
   }

@@ -9,11 +9,12 @@
     <link rel="stylesheet" href="/sidebar.css" />
     <link rel="stylesheet" href="/player.css" />
     <link rel="stylesheet" href="/content.css" />
+    <link rel="stylesheet" href="/search.css" />
   </head>
   <body>
     <header>
       <div class="left-side">
-        <img src="/assets/svgs/menu.svg" alt="Hiện / Ẩn thanh bên" />
+        <input id="menu" type="checkbox" aria-label="Hiện / Ẩn thanh bên" />
         <a href="/index.html">Moodzika</a>
       </div>
       <form action="/search.html">
@@ -40,7 +41,7 @@
         <div class="playlists">
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana%20Band%20cover.jpg"
+              src="/assets/images/havana.png"
               width="200"
               height="200"
               alt=""
@@ -49,7 +50,7 @@
           </div>
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana%20Band%20cover.jpg"
+              src="/assets/images/Burzum-nhac-den-playist-cover.jpg"
               width="200"
               height="200"
               alt=""
@@ -58,12 +59,12 @@
           </div>
           <div class="playlist">
             <img
-              src="/assets/images/Nirvana%20Band%20cover.jpg"
+              src="/assets/playlist/cover.png"
               width="200"
               height="200"
               alt=""
             />
-            <a href="/playlists/list-2.html">nhạc vàng</a>
+            <a href="/playlists/list-2.html">nhạc đỏ</a>
           </div>
         </div>
       </div>
@@ -77,16 +78,16 @@
           <div class="results">
             <div>
               <h2>Kết quả hàng đầu</h2>
-              <a class="top-result round" href="/artists/Nirvana.html">
+              <a class="top-result round" href="/artists/DaftPunk.html">
                 <div class="cover">
                   <img
                     class="real-cover"
-                    src="/assets/images/Nirvana%20Band%20cover.jpg"
-                    alt="Ban nhạc Nirvana"
+                    src="/assets/artists/profile.png"
+                    alt="Daft Punk"
                   />
                 </div>
-                <h2>Nirvana</h2>
-                Ban nhạc
+                <h2>Daft Punk</h2>
+                Tác giả
               </a>
             </div>
             <div>
@@ -94,62 +95,91 @@
               <div class="song">
                 <a class="song-info" href="/player-expanded.html">
                   <div class="cover">
-                    <img
-                      class="real-cover"
-                      src="/assets/images/NirvanaNevermindalbumcover.jpg"
-                      alt="Bìa album Nevermind"
-                    />
+                    <img src="/assets/artists/single4.png" alt="Bìa Derezzed (So Amazing Mix)" />
                   </div>
-                  <span><strong>Lithium</strong><small>Nirvana</small></span>
-                  <small>4:17</small>
-                </a>
-              </div>
-              <div class="song">
-                <a class="song-info" href="/player-expanded.html">
-                  <div class="cover">
-                    <img src="/assets/svgs/cover.png" />
-                  </div>
-                  <span><strong>Sau cơn suy</strong><small>RHYDER</small></span>
-                  <small>3:13</small>
+                  <span><strong>Derezzed (So Amazing Mix)</strong><small>Daft Punk</small></span>
                 </a>
                 <span aria-hidden="true">♡</span>
               </div>
               <div class="song">
                 <a class="song-info" href="/player-expanded.html">
                   <div class="cover">
-                    <img src="/assets/svgs/cover.png" />
+                    <img src="/assets/player-expanded/cover14.png" alt="Bìa Get Luckey" />
                   </div>
-                  <span><strong>Thói hư</strong><small>RHYDER</small></span>
-                  <small>3:08</small>
+                  <span><strong>Get Luckey</strong><small>Daft Punk</small></span>
+                </a>
+                <span aria-hidden="true">♡</span>
+              </div>
+              <div class="song">
+                <a class="song-info" href="/player-expanded.html">
+                  <div class="cover">
+                    <img src="/assets/player-expanded/cover15.png" alt="Bìa GLBTM" />
+                  </div>
+                  <span><strong>GLBTM</strong><small>Daft Punk</small></span>
                 </a>
                 <span aria-hidden="true" class="active">♥</span>
               </div>
               <div class="song">
                 <a class="song-info" href="/player-expanded.html">
                   <div class="cover">
-                    <img src="/assets/svgs/cover.png" />
+                    <img src="/assets/player-expanded/cover16.png" alt="Bìa Infinity Repeating" />
                   </div>
-                  <span><strong>Sao băng</strong><small>RHYDER</small></span>
-                  <small>3:02</small>
+                  <span><strong>Infinity Repeating</strong><small>Daft Punk</small></span>
                 </a>
                 <span aria-hidden="true">♡</span>
               </div>
             </div>
           </div>
-          <h2>Nevermind</h2>
+          <h2>Top bài hát của Daft Punk</h2>
           <div class="albums">
             <article>
-              <a href="/player-expanded.html">
-                <div class="cover">
-                  <img
-                    class="real-cover"
-                    src="/assets/images/NirvanaNevermindalbumcover.jpg"
-                    alt="Bìa album Nevermind"
-                  />
-                </div>
-                <h3>Lithium</h3>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album4.png" alt="Bìa Random Access Me.." /></div>
+                <h3>Random Access Me..</h3>
               </a>
-              <p><a href="/artists/Nirvana.html">Nirvana</a></p>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
+            </article>
+            <article>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album5.png" alt="Bìa TRON Legacy (The ..." /></div>
+                <h3>TRON Legacy (The ...</h3>
+              </a>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
+            </article>
+            <article>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album7.png" alt="Bìa Homwork" /></div>
+                <h3>Homwork</h3>
+              </a>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
+            </article>
+            <article>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album8.png" alt="Bìa Human After All" /></div>
+                <h3>Human After All</h3>
+              </a>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
+            </article>
+            <article>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album9.png" alt="Bìa Discovery" /></div>
+                <h3>Discovery</h3>
+              </a>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
+            </article>
+            <article>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album7.png" alt="Bìa Alive" /></div>
+                <h3>Alive</h3>
+              </a>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
+            </article>
+            <article>
+              <a href="/artists/DaftPunk/albums.html">
+                <div class="cover"><img src="/assets/artists/album10.png" alt="Bìa Random Access Memory" /></div>
+                <h3>Random Access Memory</h3>
+              </a>
+              <p><a href="/artists/DaftPunk.html">Daft Punk</a></p>
             </article>
           </div>
         </div>
@@ -162,16 +192,16 @@
         <a href="/player-expanded.html">
           <div class="cover">
             <img
-              src="/assets/images/NirvanaNevermindalbumcover.jpg"
-              alt="Nevermind"
+              src="/assets/images/Blinding%20Lights%20-%20The%20Weedknd.PNG"
+              alt="Bìa Blinding Lights"
               width="30"
               height="30"
             />
           </div>
         </a>
         <div>
-          <a href="/album.html" class="song-name">Lithium</a> <br />
-          <a href="/artists/Nirvana.html" class="artist">Nirvana</a>
+          <a href="/player-expanded.html" class="song-name">Blinding Lights</a> <br />
+          <a href="/artists.html" class="artist">The Weedknd</a>
         </div>
       </div>
       <div class="controls">

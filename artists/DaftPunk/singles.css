@@ -44,7 +44,13 @@
   text-wrap: pretty;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
+  #singles article p {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    white-space: normal;
+  }
+
   #singles .albums {
     grid-auto-flow: row;
     grid-template-columns: repeat(2, minmax(0, 1fr));

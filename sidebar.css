@@ -47,3 +47,44 @@
 
   border-radius: 10px;
 }
+
+@media (width > 860px) {
+  body:has(#menu:checked) .sidebar {
+    display: none;
+  }
+
+  body:has(#menu:checked) main {
+    --content-indent: 2em;
+    --rail: 0px;
+
+    left: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .content .sidebar {
+    top: var(--header-height);
+    bottom: var(--player-height);
+
+    display: none;
+
+    margin: 0;
+
+    width: min(85vw, 280px);
+    height: auto;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: 8px 0 20px #0003;
+  }
+
+  body:has(#menu:checked) .sidebar {
+    display: flex;
+  }
+
+  .sidebar a {
+    display: flex;
+    align-items: center;
+
+    min-height: 42px;
+  }
+}
