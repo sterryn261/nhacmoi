@@ -1,250 +1,77 @@
-@font-face {
-  font-family: Inter;
-  font-weight: 400;
-  src: url("assets/player-expanded/inter-400.ttf");
+.album {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
 }
-
-@font-face {
-  font-family: Inter;
-  font-weight: 600;
-  src: url("assets/player-expanded/inter-600.ttf");
-}
-
-@font-face {
-  font-family: Inter;
-  font-weight: 700;
-  src: url("assets/player-expanded/inter-700.ttf");
-}
-
-body {
-  --primary: #1e1e1e;
-  --secondary: #fbfbfb;
-  --rail: clamp(234px, 15.417vw, 296px);
-  --gutter: clamp(16px, 2.24vw, 43px);
-
-  background: linear-gradient(#9b9b9b 0.962%, #353535 90.385%);
-
-  font-family: Inter, sans-serif;
-}
-
-header {
-  padding-inline: clamp(12px, 1.46vw, 28px);
-
-  height: 80px;
-}
-
-.left-side {
-  gap: 22px;
-
-  width: 239px;
-}
-
-header a {
-  font: 700 32px Inter, sans-serif;
-}
-
-#menu {
-  margin: 0;
-
-  background: url("assets/player-expanded/menu.svg") center / contain no-repeat;
-
-  appearance: none;
-  cursor: pointer;
-  width: 42px;
-  height: 42px;
-}
-
-header input[type="text"] {
-  color: #353535;
-
-  font: 18px Inter, sans-serif;
-
-  width: min(46vw, 680px);
-  height: 39px;
-}
-
-header .avatar {
-  width: 54px;
-  height: 54px;
-  background-size: cover;
-}
-
-.sidebar {
-  margin-top: 80px;
-
-  width: var(--rail);
-  height: calc(100dvh - 177px);
-  overflow-y: auto;
-}
-
-.player {
-  height: 97px;
-}
-
-body:has(#menu:checked) .sidebar {
-  display: none;
-}
-
-body:has(#menu:checked) main {
-  left: 0;
-}
-
-main {
-  inset: 80px 0 97px var(--rail);
-
-  padding: 0 0 24px;
-
-  width: auto;
-  overflow: auto;
-  scrollbar-width: none;
-}
-
-/* Thông tin album */
+/* Bìa album */
 .hero {
   display: flex;
   align-items: flex-end;
-  gap: min(3vw, 37px);
-
-  padding: 58px 16px 0 calc(var(--gutter) + 5px);
-
-  font-size: 24px;
-  line-height: 29px;
+  gap: 2em;
 }
 
 .hero img {
   display: block;
 
-  border-radius: 9px;
+  border-radius: 10px;
 
-  width: min(29vw, 375px);
+  width: 20em;
   aspect-ratio: 1;
   object-fit: cover;
 }
 
 .hero h1 {
   margin: 5px 0 17px;
-
-  font: 600 clamp(48px, 5vw, 96px)/1.20833 Inter, sans-serif;
 }
 
-.hero small {
+.hero .subinfo {
   display: flex;
   align-items: center;
-  gap: 7px;
-
-  margin-bottom: 9px;
-
-  color: #a1a1a1;
-
-  font: 600 16px/19px Inter, sans-serif;
+  gap: 0.5em;
 }
 
-.hero small::before {
-  flex: none;
+.hero .subinfo img {
+  width: 2em;
+  height: 2em;
 
-  border-radius: 50%;
-
-  background: #e3e3e3 url("assets/album/artist.png") center / cover;
-
-  content: "";
-  width: 29px;
-  height: 29px;
+  border-radius: 1000px;
 }
-
-.hero b {
-  color: var(--secondary);
-
-  font-weight: 600;
+.hero .subinfo a {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+h1 {
+  font: var(--font-album-name);
 }
 
 .actions {
   display: flex;
   align-items: center;
-  gap: min(4vw, 40px);
-
-  margin: 31px 0 0 calc(var(--gutter) - 5px);
+  gap: 2em;
 }
 
-.actions img {
-  display: block;
-}
-
-.actions a:first-child img {
+.actions a img {
   width: 83px;
 }
 
-.actions > img {
+.actions img {
   width: 55px;
-}
-
-#album input {
-  flex: none;
-
-  margin: 0;
-
-  background: var(--icon) center / contain no-repeat;
-
-  appearance: none;
-  cursor: pointer;
-  width: var(--size);
-  height: var(--size);
-}
-
-.actions input {
-  --icon: url("assets/album/favorite.svg");
-  --size: 55px;
-}
-
-.song input {
-  --icon: url("assets/album/heart.svg");
-  --size: 24px;
-}
-
-#album input:checked {
-  --icon: url("assets/album/liked.svg");
 }
 
 /* Danh sách bài hát */
 .table-head {
-  display: grid;
-  grid-template-columns: 33px 1fr 24px;
-  gap: 11px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 
-  padding: 34px 35px 0 24px;
+  padding: 0 3.5em 1em 1em;
 
-  margin-left: var(--gutter);
-
-  color: #a1a1a1;
-
-  font: 600 16px/19px Inter, sans-serif;
-
-  width: min(1440px, 100% - 2 * var(--gutter));
-  height: 64px;
+  border-bottom: 3px solid var(--primary-active);
 }
 
 .table-head span {
-  color: inherit;
-}
-
-.table-head img {
-  margin-top: -21px;
-}
-
-.table-head::after {
-  position: absolute;
-  left: 0;
-
-  margin-top: 30px;
-
-  background: url("assets/album/divider.svg") center / 100% 100% no-repeat;
-
-  content: "";
-  width: 100%;
-  height: 1px;
-}
-
-.table-head + .song {
-  margin-top: 8px;
+  color: var(--primary-active);
 }
 
 .song,
@@ -255,6 +82,10 @@ main {
 }
 
 .song {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
   padding: 12px 24px;
 
   border-radius: 8px;
@@ -264,142 +95,25 @@ main {
   width: min(1464px, 100% - 2 * var(--gutter));
 }
 
-.song:hover,
-.song:focus-within {
-  background: #ffffff12;
+.song:hover {
+  background: var(--primary-disabled);
 }
 
 .song-info {
-  flex: 1;
-
-  font-size: 22px;
-  line-height: 27px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 
   min-width: 0;
 }
 
-.number,
-.table-head span:first-child {
-  flex: none;
-
-  text-align: right;
-
-  width: 33px;
+.song-info .title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
 }
-
-.song-info strong {
-  display: block;
-
-  margin-bottom: 5px;
-
-  overflow-wrap: anywhere;
-}
-
-.song-info small {
-  display: block;
-
-  font-size: 18px;
-  line-height: 22px;
-}
-
-.song-info > small {
-  margin-left: auto;
-}
-
-@media (max-width: 1050px) {
-  .player #clock {
-    display: none;
-  }
-}
-
-@media (max-width: 860px) {
-  main {
-    left: 0;
-  }
-
-  .sidebar,
-  .player .options {
-    display: none;
-  }
-
-  body:has(#menu:checked) .sidebar {
-    display: flex;
-  }
-}
-
-@media (max-width: 680px) {
-  .left-side {
-    gap: 4px;
-
-    width: auto;
-  }
-
-  header a {
-    font-size: 20px;
-  }
-
-  header .avatar,
-  .player .track .cover {
-    display: none;
-  }
-
-  header input[type="text"] {
-    font-size: 14px;
-
-    width: 38vw;
-  }
-
-  .hero {
-    align-items: center;
-    flex-direction: column;
-
-    padding: 24px 12px 0;
-
-    text-align: center;
-  }
-
-  .hero img {
-    width: min(52vw, 260px);
-  }
-
-  .hero small {
-    font-size: 14px;
-  }
-
-  .actions {
-    justify-content: space-evenly;
-    gap: 0;
-
-    margin: 14px 0 0;
-  }
-
-  .actions input {
-    --size: 40px;
-  }
-
-  .actions img {
-    width: 40px;
-  }
-
-  .actions a:first-child img {
-    width: 60px;
-  }
-
-  .song,
-  .table-head {
-    padding-inline: 0;
-  }
-
-  .song-info {
-    font-size: 17px;
-    line-height: 22px;
-  }
-
-  .song-info small {
-    font-size: 15px;
-  }
-
-  .player {
-    padding-inline: 12px;
-  }
+.song .right-side {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
 }
