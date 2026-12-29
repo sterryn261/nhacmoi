@@ -29,3 +29,36 @@
 .page-detail .albums .cover {
   border-radius: 10px;
 }
+
+@media (max-width: 860px) {
+  .page-detail {
+    padding: 0;
+  }
+
+  .page-detail .albums,
+  .page-detail .artist {
+    grid-template-columns: repeat(auto-fill, minmax(max(130px, 28%), 1fr));
+    gap: 20px 14px;
+
+    overflow: visible;
+  }
+
+  .page-detail .cover {
+    margin-bottom: 8px;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  .page-detail h3 {
+    font-size: 1rem;
+  }
+
+  .page-detail article p {
+    margin-top: 4px;
+
+    font-size: 0.875rem;
+  }
+}

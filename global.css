@@ -163,3 +163,23 @@ a {
 img {
   display: block;
 }
+
+@media (max-width: 860px) {
+  :root {
+    --header-height: 64px;
+    --player-height: calc(100px + env(safe-area-inset-bottom, 0px));
+    --font-primary: 16px var(--font-sans);
+    --font-primary-bold: 600 16px var(--font-sans);
+    --font-secondary: 14px var(--font-sans);
+
+    font: var(--font-primary);
+  }
+
+  main {
+    overflow-wrap: anywhere;
+  }
+
+  main h2 {
+    font-size: 1.25rem;
+  }
+}

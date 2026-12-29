@@ -139,3 +139,61 @@ h1 {
   flex-direction: row;
   gap: 1em;
 }
+
+@media (max-width: 860px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    text-align: center;
+  }
+
+  .hero .cover img {
+    width: min(58vw, 260px);
+  }
+
+  .hero h1 {
+    margin-bottom: 10px;
+
+    font-size: clamp(32px, 9vw, 48px);
+  }
+
+  .hero .subinfo {
+    flex-wrap: wrap;
+    justify-content: center;
+
+    font-size: 14px;
+  }
+
+  .actions {
+    justify-content: center;
+    gap: clamp(8px, 3vw, 20px);
+  }
+
+  .actions input {
+    --size: 40px;
+  }
+
+  .actions img {
+    width: 40px;
+  }
+
+  .table-head {
+    padding: 0 46px 10px 4px;
+  }
+
+  .song {
+    padding-inline: 4px;
+  }
+
+  .song .left-side,
+  .song-info .title {
+    min-width: 0;
+  }
+
+  .song .right-side,
+  .song .number {
+    flex: none;
+  }
+}

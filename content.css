@@ -5,11 +5,22 @@ main {
   width: 100vw;
 
   padding: 5em 2em;
-  padding-left: 15em;
+  padding-left: var(--content-indent, 15em);
 
   overflow-x: scroll;
 }
 
 .expanded-player main {
   padding-left: 0;
+}
+
+@media (max-width: 860px) {
+  .content:not(.expanded-player) main {
+    inset: var(--header-height) 0 var(--player-height);
+
+    padding: 16px;
+
+    width: auto;
+    overflow: auto;
+  }
 }

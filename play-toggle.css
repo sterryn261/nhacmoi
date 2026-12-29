@@ -82,7 +82,11 @@
   background: linear-gradient(to right, var(--accent) 40%, #555 var(--progress, 0%));
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
+  .player .play-toggle {
+    --button-size: 34px;
+  }
+
   .play-toggle.round {
     --button-size: 60px;
   }

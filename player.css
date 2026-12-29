@@ -304,18 +304,38 @@ body:has(#shuffle:checked) .shuffle::after {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 860px) {
   .player {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: 1fr 1fr;
     align-items: center;
 
-    padding: 6px 12px 2px;
+    padding: 6px 12px calc(2px + env(safe-area-inset-bottom, 0px));
+
+    width: 100%;
   }
 
-  .player .track .cover {
+  body .player {
+    height: var(--player-height);
+  }
+
+  .player .track,
+  .player .track > div {
+    min-width: 0;
+  }
+
+  .player .track > a,
+  .player .track br {
     display: none;
+  }
+
+  .player .track div a {
+    display: block;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
   }
 
   .player .track,
@@ -324,11 +344,11 @@ body:has(#shuffle:checked) .shuffle::after {
   }
 
   .player .options {
-    --volume-width: 140px;
+    --volume-width: clamp(70px, 32vw, 180px);
 
     grid-column: 1 / -1;
     justify-content: center;
-    gap: 12px;
+    gap: clamp(5px, 2vw, 12px);
   }
 
   .actions .shuffle {

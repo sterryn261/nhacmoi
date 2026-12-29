@@ -22,15 +22,7 @@ header a {
 }
 
 #menu {
-  margin: 0;
-
-  background: url("../assets/player-expanded/menu.svg") center / contain
-    no-repeat;
-
-  appearance: none;
-  cursor: pointer;
-  width: 42px;
-  height: 42px;
+  background-image: url("../assets/player-expanded/menu.svg");
 }
 
 header input[type="text"] {
@@ -60,14 +52,6 @@ header .avatar {
 
 .player {
   height: 97px;
-}
-
-body:has(#menu:checked) .sidebar {
-  display: none;
-}
-
-body:has(#menu:checked) main {
-  left: 0;
 }
 
 main {
@@ -323,41 +307,20 @@ main {
 }
 
 @media (max-width: 860px) {
-  main {
-    left: 0;
+  .content:not(.expanded-player) main {
+    padding: 0 0 24px;
   }
 
-  .sidebar {
-    display: none;
+  .tabs {
+    scroll-snap-type: x proximity;
   }
 
-  body:has(#menu:checked) .sidebar {
-    display: flex;
+  .tabs a {
+    scroll-snap-align: start;
   }
 }
 
 @media (max-width: 680px) {
-  .left-side {
-    gap: 4px;
-
-    width: auto;
-  }
-
-  header a {
-    font-size: 20px;
-  }
-
-  header .avatar,
-  .player .track .cover {
-    display: none;
-  }
-
-  header input[type="text"] {
-    font-size: 14px;
-
-    width: 38vw;
-  }
-
   .profile {
     flex-direction: column;
     justify-content: center;
@@ -401,6 +364,14 @@ main {
 
   .page h2 {
     margin: 24px 16px 12px;
+  }
+
+  .song-info > span {
+    min-width: 0;
+  }
+
+  .song-info > small {
+    flex: none;
   }
 
   .song {
@@ -469,20 +440,6 @@ main {
   background: #ffffff12;
 }
 
-:is(#collections, #collaborations) article > a {
-  position: relative;
-
-  padding-left: 66px;
-}
-
-:is(#collections, #collaborations) article .cover {
-  position: absolute;
-  top: 0;
-  left: 0;
-
-  width: 54px;
-}
-
 :is(#collections, #collaborations) h3 {
   margin: 0 0 5px;
 
@@ -493,19 +450,6 @@ main {
 :is(#collections, #collaborations) article p {
   grid-column: 2;
 
-  padding-left: 66px;
-
   line-height: 22px;
   overflow-wrap: anywhere;
-}
-
-@media (max-width: 680px) {
-  :is(#collections, #collaborations) article .cover {
-    width: 46px;
-  }
-
-  :is(#collections, #collaborations) article > a,
-  :is(#collections, #collaborations) article p {
-    padding-left: 56px;
-  }
 }
