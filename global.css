@@ -1,7 +1,7 @@
 /* Lưu ý: File HTML nào cũng phải link với cái này */
 :root {
   /* Biến màu sắc với biến font chữ */
-  --font-sans: Arial, Helvetica, sans-serif;
+  --font-sans: Inter, Arial, Helvetica, sans-serif;
   --font-primary: 18px var(--font-sans);
   --font-primary-bold: 600 18px var(--font-sans);
   --font-secondary: 16px var(--font-sans);
