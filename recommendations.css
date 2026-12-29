@@ -14,8 +14,8 @@
 }
 .page .albums,
 .page .artist {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10em, 1fr));
+  display: flex;
+  flex-direction: row;
   gap: 2em;
 
   overflow-y: scroll;
