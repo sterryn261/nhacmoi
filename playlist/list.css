@@ -125,10 +125,6 @@ main {
   width: 55px;
 }
 
-.actions a:first-child img {
-  width: 83px;
-}
-
 /* Danh sách bài hát trong playlist */
 .page.detail {
   --columns: 33px 58px minmax(0, 1fr) minmax(0, 1fr) 38px 24px;
@@ -288,7 +284,6 @@ main {
   }
 
   .sidebar,
-  .player .options,
   header .avatar {
     display: none;
   }
@@ -325,9 +320,6 @@ main {
     width: 40px;
   }
 
-  .actions a:first-child img {
-    width: 60px;
-  }
 }
 
 @media (max-width: 480px) {

@@ -340,8 +340,7 @@ main {
     left: 0;
   }
 
-  .sidebar,
-  .player .options {
+  .sidebar {
     display: none;
   }
 

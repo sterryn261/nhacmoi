@@ -169,10 +169,6 @@ main {
   display: block;
 }
 
-.actions a:first-child img {
-  width: 83px;
-}
-
 .actions > img {
   width: 55px;
 }
@@ -317,8 +313,7 @@ main {
     left: 0;
   }
 
-  .sidebar,
-  .player .options {
+  .sidebar {
     display: none;
   }
 
@@ -379,10 +374,6 @@ main {
 
   .actions img {
     width: 40px;
-  }
-
-  .actions a:first-child img {
-    width: 60px;
   }
 
   .song,

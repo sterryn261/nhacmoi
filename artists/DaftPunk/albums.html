@@ -252,10 +252,17 @@
         <span id="clock">01:43 / 04:17</span>
       </div>
       <div class="options">
-        <span class="volume"></span>
-        <img src="/assets/svgs/volume.svg" alt="Âm lượng" />
-        <img class="repeat" src="/assets/svgs/repeat.svg" alt="Lặp lại" />
-        <img src="/assets/svgs/shuffle.png" alt="Trộn bài" />
+        <input class="mute" type="checkbox" aria-label="Tắt tiếng" title="Bật / tắt tiếng" />
+        <input class="volume" type="range" min="0" max="100" value="40" aria-label="Âm lượng" />
+        <div class="loop" role="radiogroup" aria-label="Chế độ lặp">
+          <input type="radio" name="loop" id="loop-off" aria-label="Không lặp" checked />
+          <input type="radio" name="loop" id="loop-all" aria-label="Lặp danh sách" />
+          <input type="radio" name="loop" id="loop-one" aria-label="Lặp một bài" />
+          <label for="loop-all" title="Bật lặp danh sách"></label>
+          <label for="loop-one" title="Chuyển sang lặp một bài"></label>
+          <label for="loop-off" title="Tắt lặp"></label>
+        </div>
+        <input class="shuffle" id="shuffle" type="checkbox" aria-label="Phát ngẫu nhiên" title="Phát ngẫu nhiên" />
         <a class="expand" href="/player-expanded.html" aria-label="Mở rộng"
           ><img src="/assets/svgs/expand.svg" alt=""
         /></a>

@@ -309,13 +309,9 @@ header .avatar {
   border-top: 1px solid var(--primary-disabled);
 }
 
-.volume {
-  min-width: 0;
-  max-width: 200px;
-}
-
-.shuffle {
-  width: 41px;
+.expanded-player .options {
+  --control-size: 45px;
+  --volume-width: 200px;
 }
 
 .collapse {

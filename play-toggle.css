@@ -1,0 +1,89 @@
+/* Hai nút dùng chung trạng thái của một checkbox. */
+#play-state {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+
+#play-state:focus-visible ~ * .play-toggle {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.play-toggle {
+  --button-size: 28px;
+
+  display: grid;
+  flex: none;
+  place-items: center;
+
+  padding: 0;
+
+  border: 0;
+
+  background: transparent url("assets/svgs/play.svg") center / contain no-repeat;
+
+  cursor: pointer;
+  width: var(--button-size);
+  height: var(--button-size);
+}
+
+.play-toggle.round {
+  --button-size: 83px;
+
+  border-radius: 50%;
+
+  background-image: url("assets/album/play.svg");
+}
+
+#play-state:checked ~ * .play-toggle {
+  background-image: none;
+}
+
+#play-state:checked ~ * .play-toggle.round {
+  background-color: var(--accent);
+}
+
+#play-state:checked ~ * .play-toggle::before,
+#play-state:checked ~ * .play-toggle::after {
+  grid-area: 1 / 1;
+
+  border-radius: 8px;
+
+  background: #fbfbfb;
+
+  content: "";
+  width: 21%;
+  height: 100%;
+  transform: translateX(-121%);
+}
+
+#play-state:checked ~ * .play-toggle::after {
+  transform: translateX(121%);
+}
+
+#play-state:checked ~ * .play-toggle.round::before,
+#play-state:checked ~ * .play-toggle.round::after {
+  width: 10.53%;
+  height: 50%;
+}
+
+.play-toggle:hover {
+  filter: brightness(1.08);
+}
+
+.play-toggle:active {
+  transform: scale(0.96);
+}
+
+.player .timeline {
+  background: linear-gradient(to right, var(--accent) 40%, #555 var(--progress, 0%));
+}
+
+@media (max-width: 680px) {
+  .play-toggle.round {
+    --button-size: 60px;
+  }
+}
